@@ -1,0 +1,116 @@
+# Y-branch harness: one trunk cable from J1 splits at splice S1 into two
+# branch cables leaving at 45 degrees above and below the trunk axis (a Y
+# branch). Both VBAT and GND are spliced at S1 (two electrical joints at one
+# physical splice point). Edit this file, then run
+# `harness check examples/y-branch` and `harness build examples/y-branch`.
+project: Y Branch Harness
+revision: A
+units: mm
+description: Trunk and two 45-degree branches joined at splice S1
+library: ../../library/library.yaml
+
+defaults:
+  end_allowance_mm: 25
+  tolerance_mm: 5
+  bend_radius_factor: 5
+  fill_factor: 0.6
+  round_up_mm: 1
+
+nets:
+  VBAT:
+    description: Battery positive feed
+    current_a: 1.0
+    voltage_v: 12
+  GND:
+    description: Battery return
+    current_a: 1.0
+
+connectors:
+  J1:
+    part: molex-43025-0200
+    label: Source receptacle
+    at: [0, 0]
+    angle_deg: 0
+  P1:
+    part: molex-43020-0200
+    label: Upper 45-degree branch plug
+    at: [200, 80]
+    # Cable exits P1 toward S1 along (-1, -1), i.e. -135 degrees.
+    angle_deg: -135
+  P2:
+    part: molex-43020-0200
+    label: Lower 45-degree branch plug
+    at: [200, -80]
+    # Cable exits P2 toward S1 along (-1, +1), i.e. +135 degrees.
+    angle_deg: 135
+
+splices:
+  S1:
+    at: [120, 0]
+    label: Y branch splice
+    notes: Branch cables leave at 45 degrees above and below the trunk.
+
+cables:
+  C1:
+    from: J1
+    to: S1
+    covering: braided-sleeve-8
+    route: [[0, 0], [120, 0]]
+  C2:
+    from: S1
+    to: P1
+    covering: braided-sleeve-8
+    # 45-degree branch: +80 mm in X and +80 mm in Y (route 113.137 mm).
+    route: [[120, 0], [200, 80]]
+  C3:
+    from: S1
+    to: P2
+    covering: braided-sleeve-8
+    # 45-degree branch: +80 mm in X and -80 mm in Y (route 113.137 mm).
+    route: [[120, 0], [200, -80]]
+
+wires:
+  # Trunk leg (C1)
+  W1:
+    net: VBAT
+    from: J1.1
+    to: S1
+    wire: pvc-awg22
+    color: red
+  W2:
+    net: GND
+    from: J1.2
+    to: S1
+    wire: pvc-awg22
+    color: black
+  # Upper 45-degree branch to P1 (C2)
+  W3:
+    net: VBAT
+    from: S1
+    to: P1.1
+    wire: pvc-awg22
+    color: red
+  W4:
+    net: GND
+    from: S1
+    to: P1.2
+    wire: pvc-awg22
+    color: black
+  # Lower 45-degree branch to P2 (C3)
+  W5:
+    net: VBAT
+    from: S1
+    to: P2.1
+    wire: pvc-awg22
+    color: red
+  W6:
+    net: GND
+    from: S1
+    to: P2.2
+    wire: pvc-awg22
+    color: black
+
+notes:
+  - Branch cables C2 and C3 leave splice S1 at 45 degrees above and below the trunk axis (Y branch).
+  - Each wire is cut per cable segment; wires with the same net and splice id are joined at that splice.
+  - Confirm connector and terminal ratings against the part datasheets before production.

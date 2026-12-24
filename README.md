@@ -4,8 +4,8 @@
 list / cut list, a label list, a bill of materials with sourcing data, 2D manufacturing
 drawings (1:1 nailboard assembly, cable schedule, per-connector pinouts, wire list, BOM)
 and a simplified 3D SolidCraft model. It supports twisted wire groups, cable shields and
-drain wires, purchased multi-core jacketed cables, splices and branches, and
-wire/cable labels.
+drain wires, purchased multi-core jacketed cables, T and Y splices/branches (including
+45° branch legs), and wire/cable labels.
 
 - **Source of truth** — `harness.yaml` (the project) and a part library YAML. The agent
   edits these files; the Rust engine resolves, validates and draws. Generated files
@@ -42,6 +42,10 @@ target\release\harness.exe build examples\demo --out examples\demo\out
 # Include the simplified SolidCraft 3D model under out/3d (or run it separately)
 target\release\harness.exe build examples\branch --out examples\branch\out --3d
 target\release\harness.exe model3d examples\branch --out examples\branch\out\3d
+
+# 45-degree Y-branch example (T and Y branch routes are ordinary polylines)
+target\release\harness.exe check examples\y-branch
+target\release\harness.exe build examples\y-branch --out examples\y-branch\out --3d
 ```
 
 `build` writes:
@@ -254,7 +258,12 @@ status note; `model3d` reports the error and exits 1.
 - The assembly sheet draws a concentric splice marker at `at` and a splice note; the BOM
   adds a `Splice`/`splice-joint` row per splice with quantity = number of distinct nets
   joined there and notes listing the wires per net.
-- Example: `examples/branch` (one trunk splitting to two branches at `S1`).
+- Branch topology is defined purely by the attached cable routes (2D polylines): a T
+  branch leaves the trunk at 90°, and a Y branch leaves at ±45° (or any other angle).
+  Connector exit angles, route lengths, cut lengths, assembly labels/dimensions and 3D
+  tubes/connector rotations all follow the diagonal geometry; no special angle option is
+  needed. Examples: `examples/branch` (90° T branch) and `examples/y-branch` (±45° Y
+  branch).
 
 ## Project file (`harness.yaml`)
 
@@ -430,7 +439,8 @@ library/library.yaml       seed part library
 examples/demo/             demo project with generated `out/`
 examples/shielded-pair/    twisted-pair + braid shield + drain example
 examples/multicore/        multi-core jacketed cable part example
-examples/branch/           trunk + splice + two branch cables example
+examples/branch/           trunk + splice + two 90-degree (T) branch cables example
+examples/y-branch/         trunk + splice + two 45-degree (Y) branch cables example
 examples/*/out/            checked-in reference outputs per example:
                            cad/*.dxf, svg/*.svg and 3d/* (signature 3D model files)
 docs/user-guide.md         user/agent guide: CLI, MCP, YAML, calculations, outputs
@@ -441,8 +451,9 @@ skills/harness-design/     agent skill for designing harnesses
 
 ## Current scope and limitations
 
-- Cables run between connectors and/or splices; splices support multi-leg branches and
-  chained splice-to-splice segments. A single cable route is a 2D polyline between two
+- Cables run between connectors and/or splices; splices support multi-leg branches
+  (including 90° T and 45° Y branches via arbitrary route polylines) and chained
+  splice-to-splice segments. A single cable route is a 2D polyline between two
   nodes; every wire belongs to one cable segment and is cut per segment. Twisted wire
   groups, cable shields/drain wires, multi-core jacketed cable parts, labels and
   sourcing columns are supported. Wire `via:` waypoints are not implemented.

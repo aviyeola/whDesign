@@ -4,6 +4,7 @@
 use std::path::{Path, PathBuf};
 
 use harness_core::edit::{apply_edit, parse_project_yaml, EditOp, NodeKind};
+use harness_core::geometry::Point;
 use harness_core::library::Library;
 use harness_core::model::Project;
 use harness_core::resolve::{resolve, Resolved, RouteSource};
@@ -265,6 +266,96 @@ fn move_splice_updates_every_attached_branch_route() {
     assert!(r.cables["C1"].path.last().map(|p| p.pair()) == Some([130.0, 20.0]));
     assert!(r.cables["C2"].path.first().map(|p| p.pair()) == Some([130.0, 20.0]));
     assert!(r.cables["C3"].path.first().map(|p| p.pair()) == Some([130.0, 20.0]));
+}
+
+#[test]
+fn resize_y_branch_diagonal_leg_follows_its_45_degree_direction() {
+    let yaml = example("y-branch");
+    let out = apply_ok(
+        &yaml,
+        EditOp::ResizeCable {
+            id: "C2".into(),
+            length_mm: Some(127.279),
+            by_mm: None,
+        },
+    );
+    assert!(out.contains("at: [210, 90]"), "{out}");
+    assert!(out.contains("route: [[120, 0], [210, 90]]"), "{out}");
+    assert!(
+        out.contains("    # 45-degree branch: +80 mm in X and +80 mm in Y (route 113.137 mm)."),
+        "{out}"
+    );
+    assert!(out.contains("# Y-branch harness:"), "{out}");
+    let r = resolve_yaml(&out);
+    assert_eq!(r.error_count(), 0, "{:#?}", r.diagnostics);
+    let c = &r.cables["C2"];
+    let diag = (90.0f64 * 90.0 + 90.0 * 90.0).sqrt();
+    assert!((c.route_length_mm - diag).abs() < 1e-9);
+    assert!((c.cut_length_mm - 178.0).abs() < 1e-6);
+    assert_eq!(
+        c.path,
+        vec![Point::new(120.0, 0.0), Point::new(210.0, 90.0)]
+    );
+    assert!(
+        (c.path[1].sub(c.path[0]).angle_deg() - 45.0).abs() < 1e-9,
+        "diagonal leg should stay at 45 degrees"
+    );
+    assert_eq!(r.connectors["P1"].at.map(|p| p.pair()), Some([210.0, 90.0]));
+    assert_eq!(
+        r.connectors["P2"].at.map(|p| p.pair()),
+        Some([200.0, -80.0])
+    );
+    assert!(
+        (r.cables["C3"].route_length_mm - (80.0f64 * 80.0 + 80.0 * 80.0).sqrt()).abs() < 1e-9,
+        "unrelated branch C3 should not change"
+    );
+}
+
+#[test]
+fn move_y_branch_splice_updates_all_three_legs() {
+    let yaml = example("y-branch");
+    // Slide the splice 20 mm along the trunk: the trunk shortens to 140 mm and
+    // both branch routes are re-anchored to the moved splice (60, +/-80 legs).
+    let out = apply_ok(
+        &yaml,
+        EditOp::MoveNode {
+            kind: NodeKind::Splice,
+            id: "S1".into(),
+            to: None,
+            by: Some([20.0, 0.0]),
+        },
+    );
+    assert!(out.contains("at: [140, 0]"), "{out}");
+    assert!(out.contains("route: [[0, 0], [140, 0]]"), "{out}");
+    assert!(out.contains("route: [[140, 0], [200, 80]]"), "{out}");
+    assert!(out.contains("route: [[140, 0], [200, -80]]"), "{out}");
+    let r = resolve_yaml(&out);
+    assert_eq!(r.error_count(), 0, "{:#?}", r.diagnostics);
+    let branch = (60.0f64 * 60.0 + 80.0 * 80.0).sqrt();
+    assert!((r.cables["C1"].route_length_mm - 140.0).abs() < 1e-9);
+    assert!((r.cables["C2"].route_length_mm - branch).abs() < 1e-9);
+    assert!((r.cables["C3"].route_length_mm - branch).abs() < 1e-9);
+    assert!((r.cables["C2"].cut_length_mm - 150.0).abs() < 1e-6);
+    assert!((r.cables["C3"].cut_length_mm - 150.0).abs() < 1e-6);
+    let ang = (80.0f64).atan2(60.0).to_degrees();
+    assert!(
+        (r.cables["C2"].path[1]
+            .sub(r.cables["C2"].path[0])
+            .angle_deg()
+            - ang)
+            .abs()
+            < 1e-9
+    );
+    assert!(
+        (r.cables["C3"].path[1]
+            .sub(r.cables["C3"].path[0])
+            .angle_deg()
+            + ang)
+            .abs()
+            < 1e-9
+    );
+    assert!(r.cables["C2"].path.first().map(|p| p.pair()) == Some([140.0, 0.0]));
+    assert!(r.cables["C3"].path.first().map(|p| p.pair()) == Some([140.0, 0.0]));
 }
 
 #[test]

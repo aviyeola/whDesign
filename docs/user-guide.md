@@ -146,6 +146,10 @@ target\release\harness.exe build examples\branch --out examples\branch\out --3d
 # Run the 3D export separately
 target\release\harness.exe model3d examples\branch --out examples\branch\out\3d
 
+# 45-degree Y-branch example (90-degree T branch is examples\branch)
+target\release\harness.exe check examples\y-branch
+target\release\harness.exe build examples\y-branch --out examples\y-branch\out --3d
+
 # Browse library parts
 target\release\harness.exe parts --kind connectors micro-fit
 target\release\harness.exe parts --kind cables --json
@@ -702,6 +706,10 @@ Additional route rules:
 - An auto route between anchors (`BetweenAnchors`) stays implicit in the YAML; moving a
   node changes the straight line automatically. In `ResolvedCable`, the straight line is
   still materialised as the path.
+- Routes may turn through any angle, so branch legs can be horizontal/vertical (T
+  branch, 90°) or diagonal (Y branch, ±45°) simply by placing the connector/splice
+  anchors and route points accordingly. A diagonal leg of `Δx = Δy = 80 mm` has route
+  length `80√2 = 113.137… mm` (displayed `113.1 mm`), and its direction is ±45°.
 
 ### 8.2 End allowances and cut lengths
 
@@ -854,6 +862,19 @@ Rules and diagnostics:
 - BOM: one `Splice` / `splice-joint` row per splice that has at least one wire
   endpoint; quantity = number of distinct nets joined there (unit `ea`), notes list
   `S1: NET: W1, W3, ...`. There is no splice/ferrule library part selection yet.
+- **T and Y branches**: branch geometry is defined entirely by the attached cable
+  routes; no special branch flag is needed.
+  - **T branch (90°)**: attach one trunk cable and two branch cables at the splice; route
+    each branch perpendicular to the trunk, e.g. `examples/branch` with trunk `J1(0,0) →
+    S1(120,0)` and branches to `P1(120,100)` / `P2(260,0)`.
+  - **Y branch (±45°)**: place both branch endpoints symmetrically off the trunk axis
+    and route straight lines from the splice, e.g. `examples/y-branch` with `S1(120,0)`
+    and `P1(200,80)` / `P2(200,-80)`. Each leg is 45° from the trunk and 113.1 mm long;
+    connector `angle_deg` values match the diagonal exit directions (`-135` for P1,
+    `135` for P2). Auto-routes between anchors produce the same straight legs.
+  - Route lengths, segment cuts, splice membership/BOM, assembly centreline
+    labels/dimensions (rotated along diagonal legs), connector rotation and 3D tubes all
+    follow the angled geometry automatically.
 
 ### 8.8 Labels and sourcing
 
@@ -913,9 +934,13 @@ Details and edge cases:
   - For an explicit route or straight route between anchors, the `to` node moves along
     the last straight leg. If the last leg would become zero or shorter, the edit is
     refused with the minimum possible route length (move the earlier route points, move
-    the splice/node, or use `set_route`).
+    the splice/node, or use `set_route`). For a diagonal Y-branch leg the node moves
+    along its 45° direction (e.g. resizing `C2` in `examples/y-branch` from 113.137 to
+    127.279 mm moves `P1` from `(200, 80)` to `(210, 90)`).
   - Explicit routes are normalised to their cleaned point list with the new endpoint;
     routes between anchors stay implicit.
+  - Moving a splice with `--move-splice` moves the shared endpoint of every attached
+    branch route, which may change the branch angles if the outer connectors stay put.
   - A `length_mm`-only auto route (`FromLength`) updates `length_mm` directly.
   - Any existing `length_mm` on a touched cable is kept in sync with the new route
     length so edits never introduce `E071`.
@@ -1021,7 +1046,7 @@ Sheets are built in this order:
 
 | Sheet name | Title | Content |
 |---|---|---|
-| `01-assembly` | Cable harness assembly — 1:1 nailboard | 1:1 layout. Each cable route is drawn with a centreline, offset outlines at ±`draw_od/2` with flat end caps (when draw OD > 0), segment dimensions (offset to the right of travel by `radius + 10 mm`), and a stacked label at mid-route: `<id>  L=<route>  Ø<draw_od>` plus covering name, `Shield: <name>`, and `Twists: <name> (<wires>); ...`. Splices: concentric circles (`3.2`/`1.0` mm) with title above. Connectors with known part and anchor: body outline drawn from `at` backwards along exit direction, scaled 1:1, cavity grid circles/labels, `<id> - <label>` and part name. Notes include standard notes, per-cable allowance/geometry notes, per-twist notes and per-splice notes. |
+| `01-assembly` | Cable harness assembly — 1:1 nailboard | 1:1 layout. Each cable route is drawn with a centreline, offset outlines at ±`draw_od/2` with flat end caps (when draw OD > 0), segment dimensions (offset to the right of travel by `radius + 10 mm`), and a stacked label at mid-route: `<id>  L=<route>  Ø<draw_od>` plus covering name, `Shield: <name>`, and `Twists: <name> (<wires>); ...`. Labels and dimensions follow the route direction, including diagonal 45° branch legs (rotated to the readable angle). Splices: concentric circles (`3.2`/`1.0` mm) with title above. Connectors with known part and anchor: body outline drawn from `at` backwards along exit direction, scaled 1:1, cavity grid circles/labels, `<id> - <label>` and part name. Notes include standard notes, per-cable allowance/geometry notes, per-twist notes and per-splice notes. |
 | `02-cable-schedule` | Cable schedule | Table columns: `Cable, From, To, Route mm, Cut mm, Bundle OD, Draw OD, Bend R, Covering, Shield, Twists`. |
 | `pinout-<slug>` | Connector pinout — `<id>` | One sheet per connector with a known part. Face view scaled by `clamp(150 / body_width, 2.5, 6.0)`, marked “not to scale” with cable-side marker, cavity circles/labels, and table columns: `Cavity, Net, Wire, AWG, Color, To` (empty cells shown as `—`). `<slug>` lowercases ASCII alphanumerics and turns runs of other characters into `-`. Title block heading includes `<id> — <part name>`. |
 | `03-wire-list` (or `03-wire-list-1`, `-2`, …) | Wire list / cut list (page N) | Wire rows, up to **28 rows per page**. If only one page, name is `03-wire-list`; with more than one page, sheets are `03-wire-list-1`, `03-wire-list-2`, etc. Columns: `Item, Wire, Net, From, To, Wire part, AWG, Color, Twist, Role, Cut mm, Tol ±mm`. |
@@ -1060,10 +1085,11 @@ The 3D model is deliberately simplified and contains only:
 
 - **Connector body blocks** (`CONN_<id>`): box length = body depth, width =
   max(body width, 1), height = `clamp(depth × 0.8, 6, 24)` mm, front face at `at`,
-  rotated by exit direction, bottom at z = 0 (centre at height/2). Dark slate
-  `#1f2937`.
+  rotated by exit direction (including diagonal Y-branch angles such as ±135°), bottom
+  at z = 0 (centre at height/2). Dark slate `#1f2937`.
 - **Cable/bundle tubes**: one cylinder per cleaned route segment
-  (`CABLE_<id>_segN`), radius `max(draw_od / 2, 1)` mm, plus spherical elbows
+  (`CABLE_<id>_segN`), radius `max(draw_od / 2, 1)` mm, with a horizontal axis along
+  the segment direction (`[ux, uy, 0]`, including ±45° diagonals), plus spherical elbows
   (`CABLE_<id>_elbowK`) at interior vertices, blue `#2563eb`.
 - **Splice markers** (`SPLICE_<id>`): one sphere per splice with anchor, radius
   `max(max attached cable draw radius + 1.5, 3.0)` mm, amber `#f59e0b`.
@@ -1130,7 +1156,7 @@ Example manifests from existing outputs are in `examples/<name>/out/build.json`.
 
 ## 11. Worked examples
 
-All four example projects are validated and regenerated; their `out/` directories
+All five example projects are validated and regenerated; their `out/` directories
 contain the expected outputs. Run them without mutating the source as shown in section 3.
 
 ### 11.1 `examples/demo` — simple point-to-point
@@ -1205,6 +1231,29 @@ contain the expected outputs. Run them without mutating the source as shown in s
   7 simplified bodies: 3 connector boxes (`J1`, `P1`, `P2`), 3 one-segment cable tubes
   (each route is a straight two-point segment), and 1 splice sphere for `S1`.
 
+### 11.5 `examples/y-branch` — 45° Y branch at a splice
+
+- Project: Y Branch Harness, rev A, nodes `J1` at `(0,0)` (angle 0°), `P1` at `(200,80)`
+  (angle −135°), `P2` at `(200,-80)` (angle 135°), splice `S1` at `(120,0)`; 3 cables,
+  each covered with `braided-sleeve-8`. The two branch cables leave `S1` at +45° and
+  −45° from the trunk axis (a Y branch); a 90° T branch is `examples/branch` (§11.4).
+- Cables: C1 `J1 → S1` route 120.0 mm cut 170.0 mm; C2 `S1 → P1` route 113.1 mm
+  (`√(80²+80²) = 113.137…`) cut 164.0 mm; C3 `S1 → P2` route 113.1 mm cut 164.0 mm
+  (each bundle OD 2.92 mm, draw OD 8.0 mm, bend radius 24.0 mm). Allowances 25+25 mm
+  each end.
+- Wires: W1/W2 `J1.1/J1.2 → S1` (VBAT/GND, 22 AWG red/black) cut 170; W3/W4
+  `S1 → P1.1/P1.2` cut 164; W5/W6 `S1 → P2.1/P2.2` cut 164.
+- Splice S1 joins two nets: VBAT (W1, W3, W5) and GND (W2, W4, W6) — `W012` not
+  triggered because each net has ≥ 2 wire ends.
+- BOM (12 rows): 3 connectors, 1 `Splice` row `splice-joint` qty 2 `ea` with notes
+  `S1: VBAT: W1, W3, W5; GND: W2, W4, W6`, 3 terminal rows (qty 2 each, cavities 1,2),
+  2 wire rows (pvc-awg22 red qty 3 pcs total length 498.0 mm; black qty 3 pcs
+  498.0 mm), 3 covering rows (120.0, 113.1, 113.1 mm). 7 sheets (extra `pinout-p2`),
+  21 CAD files, 7 simplified bodies: 3 connector boxes (`J1`, `P1`, `P2`), 3 one-segment
+  cable tubes (the diagonal tubes have horizontal axes `[0.707106781, ±0.707106781, 0]`
+  and height 113.137 mm), and 1 splice sphere for `S1`. Connector blocks `P1`/`P2` are
+  rotated to −135°/135°.
+
 (For exact example geometry see each `examples/<name>/harness.yaml`.)
 
 ---
@@ -1258,8 +1307,9 @@ coding agents.
 
 ## 14. Current scope and limitations
 
-- Cables run between connectors and/or splices; splices support multi-leg branches and
-  chained splice-to-splice segments. Each cable has one route; wires belong to one cable
+- Cables run between connectors and/or splices; splices support multi-leg branches
+  (including 90° T and 45° Y branches defined by ordinary route polylines) and chained
+  splice-to-splice segments. Each cable has one route; wires belong to one cable
   segment and are cut per segment. Wire `via:` waypoints are not implemented.
 - One wire per connector cavity; each cavity can be used by only one wire (`E023`).
   Terminals and seals are derived from the connector part; there is no per-cavity

@@ -1,6 +1,6 @@
 ---
 name: harness-design
-description: Design, validate, and produce manufacturing drawings, BOMs and a simplified 3D model for wire harnesses (twisted groups, shields and drain wires, multi-core jacketed cables, splices/branches, labels and sourcing) with the `harness` engine (YAML sources, `harness` CLI or `harness` MCP tools, CADCraft 2D drawings, SolidCraft 3D). Use when asked to design a cable/harness, choose connectors and wires, compute cut lengths, generate wire lists/BOMs, 1:1 nailboard drawings or a simplified 3D layout, or revise an existing harness project.
+description: Design, validate, and produce manufacturing drawings, BOMs and a simplified 3D model for wire harnesses (twisted groups, shields and drain wires, multi-core jacketed cables, splices and T/Y branches including 45-degree legs, labels and sourcing) with the `harness` engine (YAML sources, `harness` CLI or `harness` MCP tools, CADCraft 2D drawings, SolidCraft 3D). Use when asked to design a cable/harness, choose connectors and wires, compute cut lengths, generate wire lists/BOMs, 1:1 nailboard drawings or a simplified 3D layout, or revise an existing harness project.
 ---
 
 # Designing a wire harness with `harness`
@@ -127,7 +127,9 @@ Key formulas:
   (`E061`); the hint tells you how much tangent length each side needs.
 - Splices cut the run into cable segments: each cable has its own route/cut length, and
   wires are cut per segment they traverse. A splice needs ≥ 2 cables and at least one net
-  with ≥ 2 wire ends (`E073`, `W012`).
+  with ≥ 2 wire ends (`E073`, `W012`). Branch topology comes from the route geometry:
+  T branches leave at 90°, Y branches at ±45° (or any angle); route length is the
+  Euclidean sum of segments, and connector `angle_deg` should follow the exit direction.
 
 ## Workflow
 
@@ -155,7 +157,10 @@ Key formulas:
    - Labels/sourcing: `label_part` must exist in `library.labels` (`E017`); library
      `sourcing` values flow into BOM columns.
    - Splices: `from`/`to` and wire endpoints may name a splice; cable segment routes meet
-     at the splice `at`; each splice joins ≥ 2 cables and ≥ 2 wires per net.
+     at the splice `at`; each splice joins ≥ 2 cables and ≥ 2 wires per net. For a T
+     branch route branches at 90° from the trunk; for a Y branch route them at ±45°
+     (e.g. splice `(120,0)` with endpoints `(200,80)` and `(200,-80)` gives 113.137 mm
+     legs); `examples/branch` and `examples/y-branch` are reference sources.
 4. **Write/edit `harness.yaml`** under the requested project directory (e.g.
    `examples/<name>/harness.yaml`). Keep connector and splice `at` coordinates consistent
    with the first/last route points (`E044`). Provide readable labels.
@@ -251,13 +256,15 @@ Bodies are named `CONN_<id>`, `CABLE_<id>_segN`/`_elbowN` and `SPLICE_<id>`. Nee
 SolidCraft CLI 0.45.0 (`SOLIDCRAFT_CLI`, `PATH`, or `D:\Program Files\SolidCraft`).
 `build --3d` writes `out/3d/{harness-solidcraft.json,harness.sc,harness.stl,harness.png}`;
 if SolidCraft is missing `build` still succeeds and reports it as skipped, while
-`harness model3d` exits 1. `examples/branch` and `examples/multicore` show the supported
-shapes.
+`harness model3d` exits 1. `examples/branch`, `examples/y-branch` and
+`examples/multicore` show the supported shapes (including diagonal branch tubes and
+rotated connector blocks).
 
 ## Current scope
 
-- Cables run between connectors and/or splices; splices support multi-leg branches and
-  chained splice-to-splice segments. Twisted groups, shields/drain wires, multi-core
+- Cables run between connectors and/or splices; splices support multi-leg branches
+  including 90° T and 45° Y branches via ordinary route polylines, and chained
+  splice-to-splice segments. Twisted groups, shields/drain wires, multi-core
   jacketed cable parts, labels/sourcing and a simplified SolidCraft 3D layout are
   supported. Wire `via:` waypoints are not implemented. Splice joints are generic
   `splice-joint` BOM rows (no splice/ferrule part yet).

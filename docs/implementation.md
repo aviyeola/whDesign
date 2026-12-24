@@ -219,6 +219,13 @@ If no source is usable, `E043`. A zero-length path with a source also emits `E04
 When `length_mm` is positive, the source is not `FromLength`, and
 `|length_mm - route_length| > 0.5`, emit `E071`.
 
+Routes are arbitrary 2D polylines: segments may run at any angle, so T branches (90°
+legs) and Y branches (±45° legs) resolve with the same code path as orthogonally routed
+harnesses. No branch-angle field or special diagnostic exists; only endpoint matching
+(`E044`), route length agreement (`E071`) and bend radius (`E061`) apply. For example,
+`examples/y-branch` uses `S1(120,0)` with branch endpoints `P1(200,80)` and
+`P2(200,-80)`, giving 113.13708498984761 mm diagonal legs and exit directions −135°/135°.
+
 ### 3.2 Geometry helpers used at resolution
 
 - Lengths are Euclidean sums over cleaned polyline segments.
@@ -250,7 +257,9 @@ encoded in each diagnostic; errors block builds/rendering/3D/edits.
   labels (`I001`); a connector used by no wire and having no mate warns (`W011`).
 - **Splices**: no cable attached (`E073`); fewer than two cables (`E073`); no wire
   endpoints (`W012`); for each net represented by splice endpoints, fewer than two
-  wires on that net (`W012`; wires with no net are grouped as `(no net)`).
+  wires on that net (`W012`; wires with no net are grouped as `(no net)`). Attached
+  branch routes may approach the splice at any angle (T 90°, Y ±45°, etc.); angle is
+  not validated, only route endpoint coincidence with the splice `at` (`E044`).
 - **Cables**: route endpoint farther than 0.5 mm from each attached endpoint's
   explicit `at` (`E044`); negative cable `end_allowance_mm` (`E046`); cable with
   path but no wires warns (`W005`). With covering having `id_mm`: bundle OD larger
@@ -387,7 +396,8 @@ nailboard warning, followed by project `notes`.
    at their anchors/directions; cables are drawn as offset outline + centerline with
    cable labels, dimensions per segment, route labels and covering/shield/drain and
    twist annotations; splices are marked with labels and notes. Dimensions and cable
-   labels use the route path and draw OD.
+   labels use the route path and draw OD; label/dimension text rotates to the readable
+   direction so diagonal Y-branch legs (45°) render along the route.
 2. `02-cable-schedule` — table of cables: Cable, From, To, Route mm, Cut mm,
    Bundle OD, Draw OD, Bend R, Covering, Shield, Twists.
 3. One `pinout-<slug(connector id)>` per connector that has a known part, in project
@@ -517,7 +527,8 @@ Geometry and appearance:
 - **Cable/bundle tubes** — cleaned cable path. Tube radius
   `round3(max(draw_od/2, 1))`. One `solid.cylinder` per non-degenerate segment
   (length ≥ 1e-6): `CABLE_<safe id>_segN`, radius, height=segment length, base
-  `[x, y, radius]`, axis `[unit.x, unit.y, 0]` rounded to 9 decimals. One
+  `[x, y, radius]`, axis `[unit.x, unit.y, 0]` rounded to 9 decimals (supports
+  diagonal ±45° Y-branch axes such as `[0.707106781, ±0.707106781, 0]`). One
   `solid.sphere` per interior vertex: `CABLE_<safe id>_elbowK`, radius, centre
   `[x, y, radius]`. Colour `#2563eb`.
 - **Splice markers** — one `solid.sphere` per splice with an anchor:
@@ -714,7 +725,9 @@ preserving comments, blank lines, unrelated fields and line endings.
     last leg would be `<= 1e-6` mm, refuse with the minimum possible route length.
     For an explicit route, normalize the cable's route to the cleaned path with the
     new endpoint (handling a self-loop `from == to` first point).
-    Auto routes between anchors stay implicit.
+    Auto routes between anchors stay implicit. On a diagonal Y-branch leg the node
+    moves along its 45° unit direction (e.g. resizing `examples/y-branch` `C2` moves
+    `P1` from `[200, 80]` to `[210, 90]`; see `edit.rs` test).
 - `SetRoute { id, route }` — require at least two points and use them as the cable's
   route without moving nodes. Validation later refuses endpoints that disagree with
   existing anchors (`E044`).
@@ -790,15 +803,18 @@ Tests live under:
 - `harness-core/tests/shielded.rs` — twisted pair, shield, drain, BOM and sheets.
 - `harness-core/tests/multicore.rs` — multi-core resolution, BOM cable rows, I003,
   E018/E067/E068, supplied wire/colour matching.
-- `harness-core/tests/branch.rs` — splices, branch BOM rows, splice markers/notes,
-  E072/E073/E044/W012/E040, splice-to-splice wires.
+- `harness-core/tests/branch.rs` — T-branch and ±45° Y-branch examples, splices,
+  branch BOM rows, splice markers/notes, E072/E073/E044/W012/E040, splice-to-splice
+  wires, auto-routed diagonal legs, rotated assembly labels.
 - `harness-core/tests/edit.rs` — resize/move/set-route behavior, comments and
-  block fields, refusals.
+  block fields, refusals, diagonal Y-branch resize/splice moves.
 - `harness-cli/tests/cli.rs` — check/exit codes, build no-CAD outputs/manifest,
   edit resize/refusals/JSON/no-build, splice moves, render SVG/error paths,
   standalone and `--3d` SolidCraft output, parts filtering.
 - `harness-solidcraft/tests/model3d.rs` — script body sets, multi-segment elbows,
-  no forbidden pin/cavity/terminal/wire tokens, installed end-to-end export.
+  diagonal Y-branch tube axes and rotated connector blocks, no forbidden
+  pin/cavity/terminal/wire tokens, installed end-to-end export for both `branch`
+  and `y-branch`.
 
 Invariants to preserve:
 

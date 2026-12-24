@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.00 297.00">
+<title>Cable harness assembly — 1:1 nailboard — 01-assembly</title>
+<rect x="0" y="0" width="420.00" height="297.00" fill="#ffffff"/>
+<polyline points="25.000,136.040 145.000,136.040" stroke="#0b7f99" stroke-width="0.250" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 1.5"/>
+<polyline points="25.000,132.040 145.000,132.040" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="25.000,140.040 145.000,140.040" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="25.000" y1="132.040" x2="25.000" y2="140.040" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145.000" y1="132.040" x2="145.000" y2="140.040" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="25.000" y1="136.540" x2="25.000" y2="151.540" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145.000" y1="136.540" x2="145.000" y2="151.540" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="25.000" y1="150.040" x2="145.000" y2="150.040" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="25.000" y1="150.040" x2="22.671" y2="149.459" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="25.000" y1="150.040" x2="22.671" y2="150.620" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145.000" y1="150.040" x2="142.671" y2="149.459" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145.000" y1="150.040" x2="142.671" y2="150.620" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85.000" y="149.040" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="middle" fill="#4d4d4d">120.0</text>
+<text x="85.000" y="124.240" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="middle" fill="#111111">C1  L=120.0  Ø8.0</text>
+<text x="85.000" y="127.540" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="middle" fill="#111111">Braided sleeving, 8 mm</text>
+<polyline points="145.000,136.040 225.000,56.040" stroke="#0b7f99" stroke-width="0.250" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 1.5"/>
+<polyline points="142.172,133.211 222.172,53.211" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="147.828,138.868 227.828,58.868" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="142.172" y1="133.211" x2="147.828" y2="138.868" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="222.172" y1="53.211" x2="227.828" y2="58.868" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145.354" y1="136.393" x2="155.960" y2="147.000" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.354" y1="56.393" x2="235.960" y2="67.000" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="154.899" y1="145.939" x2="234.899" y2="65.939" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="154.899" y1="145.939" x2="152.842" y2="147.175" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="154.899" y1="145.939" x2="153.663" y2="147.997" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="234.899" y1="65.939" x2="232.842" y2="67.175" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="234.899" y1="65.939" x2="233.663" y2="67.997" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194.192" y="105.232" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="middle" fill="#4d4d4d" transform="rotate(-45.00 194.192 105.232)">113.1</text>
+<text x="176.656" y="87.696" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="middle" fill="#111111" transform="rotate(-45.00 176.656 87.696)">C2  L=113.1  Ø8.0</text>
+<text x="178.990" y="90.029" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="middle" fill="#111111" transform="rotate(-45.00 178.990 90.029)">Braided sleeving, 8 mm</text>
+<polyline points="145.000,136.040 225.000,216.040" stroke="#0b7f99" stroke-width="0.250" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 1.5"/>
+<polyline points="147.828,133.211 227.828,213.211" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="142.172,138.868 222.172,218.868" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="147.828" y1="133.211" x2="142.172" y2="138.868" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="227.828" y1="213.211" x2="222.172" y2="218.868" stroke="#111111" stroke-width="0.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="144.646" y1="136.393" x2="134.040" y2="147.000" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="224.646" y1="216.393" x2="214.040" y2="227.000" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="135.101" y1="145.939" x2="215.101" y2="225.939" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="135.101" y1="145.939" x2="133.864" y2="143.882" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="135.101" y1="145.939" x2="133.043" y2="144.703" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="215.101" y1="225.939" x2="213.864" y2="223.882" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="215.101" y1="225.939" x2="213.043" y2="224.703" stroke="#4d4d4d" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="175.808" y="185.232" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="middle" fill="#4d4d4d" transform="rotate(45.00 175.808 185.232)">113.1</text>
+<text x="193.344" y="167.696" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="middle" fill="#111111" transform="rotate(45.00 193.344 167.696)">C3  L=113.1  Ø8.0</text>
+<text x="191.010" y="170.029" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="middle" fill="#111111" transform="rotate(45.00 191.010 170.029)">Braided sleeving, 8 mm</text>
+<circle cx="145.000" cy="136.040" r="3.200" stroke="#1f3f8f" stroke-width="0.450" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="145.000" cy="136.040" r="1.000" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145.000" y="130.840" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="bold" text-anchor="middle" fill="#111111">S1 - Y branch splice</text>
+<polygon points="25.000,131.540 25.000,140.540 15.000,140.540 15.000,131.540" stroke="#1f3f8f" stroke-width="0.450" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="20.000" cy="137.540" r="0.810" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20.000" y="137.890" font-family="Arial, Helvetica, sans-serif" font-size="1.000" font-weight="normal" text-anchor="middle" fill="#1f3f8f">1</text>
+<circle cx="20.000" cy="134.540" r="0.810" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20.000" y="134.890" font-family="Arial, Helvetica, sans-serif" font-size="1.000" font-weight="normal" text-anchor="middle" fill="#1f3f8f">2</text>
+<text x="27.000" y="127.040" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="bold" text-anchor="start" fill="#111111">J1 - Source receptacle</text>
+<text x="27.000" y="130.540" font-family="Arial, Helvetica, sans-serif" font-size="2.000" font-weight="normal" text-anchor="start" fill="#111111">Molex Micro-Fit 3.0 receptacle, 2 circuits</text>
+<polygon points="228.182,59.222 221.818,52.858 228.889,45.787 235.253,52.151" stroke="#1f3f8f" stroke-width="0.450" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="227.475" cy="51.444" r="0.810" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227.475" y="51.794" font-family="Arial, Helvetica, sans-serif" font-size="1.000" font-weight="normal" text-anchor="middle" fill="#1f3f8f">1</text>
+<circle cx="229.596" cy="53.565" r="0.810" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="229.596" y="53.915" font-family="Arial, Helvetica, sans-serif" font-size="1.000" font-weight="normal" text-anchor="middle" fill="#1f3f8f">2</text>
+<text x="237.253" y="41.287" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="bold" text-anchor="start" fill="#111111">P1 - Upper 45-degree branch plug</text>
+<text x="237.253" y="44.787" font-family="Arial, Helvetica, sans-serif" font-size="2.000" font-weight="normal" text-anchor="start" fill="#111111">Molex Micro-Fit 3.0 plug, 2 circuits</text>
+<polygon points="221.818,219.222 228.182,212.858 235.253,219.929 228.889,226.293" stroke="#1f3f8f" stroke-width="0.450" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="229.596" cy="218.515" r="0.810" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="229.596" y="218.865" font-family="Arial, Helvetica, sans-serif" font-size="1.000" font-weight="normal" text-anchor="middle" fill="#1f3f8f">1</text>
+<circle cx="227.475" cy="220.636" r="0.810" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227.475" y="220.986" font-family="Arial, Helvetica, sans-serif" font-size="1.000" font-weight="normal" text-anchor="middle" fill="#1f3f8f">2</text>
+<text x="237.253" y="208.358" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="bold" text-anchor="start" fill="#111111">P2 - Lower 45-degree branch plug</text>
+<text x="237.253" y="211.858" font-family="Arial, Helvetica, sans-serif" font-size="2.000" font-weight="normal" text-anchor="start" fill="#111111">Molex Micro-Fit 3.0 plug, 2 circuits</text>
+<polygon points="5.000,292.000 415.000,292.000 415.000,5.000 5.000,5.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="225.000,287.000 410.000,287.000 410.000,242.000 225.000,242.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.000" y1="258.500" x2="410.000" y2="258.500" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.000" y1="267.000" x2="410.000" y2="267.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.000" y1="275.500" x2="410.000" y2="275.500" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228.000" y="250.000" font-family="Arial, Helvetica, sans-serif" font-size="4.000" font-weight="bold" text-anchor="start" fill="#111111">Y Branch Harness</text>
+<text x="228.000" y="256.700" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="normal" text-anchor="start" fill="#111111">Cable harness assembly — 1:1 nailboard</text>
+<text x="228.000" y="264.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Scale 1:1</text>
+<text x="265.000" y="264.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Units: mm</text>
+<text x="310.000" y="264.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Rev: A</text>
+<text x="353.000" y="264.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Tol: see notes</text>
+<text x="228.000" y="273.000" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Sheet: 01-assembly</text>
+<text x="343.000" y="273.000" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Date: 2026-12-24</text>
+<text x="228.000" y="282.500" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#111111">Generated by harness — verify before manufacture</text>
+<text x="15.000" y="241.000" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">1. Dimensions in mm. Cut lengths are rounded up to 1 mm after end allowances; tolerance ±5 mm unless noted.</text>
+<text x="15.000" y="244.300" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">2. Nailboard is 1:1 in model space; do not scale it — use the wire list for cut lengths.</text>
+<text x="15.000" y="247.600" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">3. Branch cables C2 and C3 leave splice S1 at 45 degrees above and below the trunk axis (Y branch).</text>
+<text x="15.000" y="250.900" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">4. Each wire is cut per cable segment; wires with the same net and splice id are joined at that splice.</text>
+<text x="15.000" y="254.200" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">5. Confirm connector and terminal ratings against the part datasheets before production.</text>
+<text x="15.000" y="257.500" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">6. Cable C1: route 120.0 mm, cut 170.0 mm = route + 25 at J1 + 25 at S1; covering Braided sleeving, 8 mm, OD 8.0 mm.</text>
+<text x="15.000" y="260.800" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">7. Cable C2: route 113.1 mm, cut 164.0 mm = route + 25 at S1 + 25 at P1; covering Braided sleeving, 8 mm, OD 8.0 mm.</text>
+<text x="15.000" y="264.100" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">8. Cable C3: route 113.1 mm, cut 164.0 mm = route + 25 at S1 + 25 at P2; covering Braided sleeving, 8 mm, OD 8.0 mm.</text>
+<text x="15.000" y="267.400" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">9. Splice S1 at (120, 0): joins W1, W2, W3, W4, W5, W6 (cables: C1, C2, C3).</text>
+</svg>

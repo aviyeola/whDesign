@@ -168,6 +168,91 @@ fn branch_script_has_connector_blocks_cable_tubes_and_splice_marker() {
 }
 
 #[test]
+fn y_branch_script_has_diagonal_tubes_and_rotated_connectors() {
+    let r = example("y-branch");
+    let commands = model_commands(&r);
+    let ids = command_ids(&commands);
+    assert_eq!(ids.iter().filter(|c| *c == "solid.box").count(), 3);
+    assert_eq!(ids.iter().filter(|c| *c == "solid.move").count(), 3);
+    assert_eq!(ids.iter().filter(|c| *c == "solid.cylinder").count(), 3);
+    assert_eq!(ids.iter().filter(|c| *c == "solid.sphere").count(), 1);
+    assert_eq!(body_count(&commands), 7);
+
+    let names = bodies(&commands);
+    assert!(names.contains(&"SPLICE_S1".to_string()));
+    assert!(names.contains(&"CABLE_C1_seg1".to_string()));
+    assert!(names.contains(&"CABLE_C2_seg1".to_string()));
+    assert!(names.contains(&"CABLE_C3_seg1".to_string()));
+
+    let cyl = |name: &str| {
+        commands
+            .iter()
+            .find(|c| c["command"] == "solid.cylinder" && c["params"]["body_name"] == name)
+            .unwrap()
+    };
+    // Trunk runs 120 mm along +X; branches run 113.137 mm at +/-45 degrees.
+    let c1 = cyl("CABLE_C1_seg1");
+    assert_eq!(c1["params"]["radius"], 4.0);
+    assert_eq!(c1["params"]["height"], 120.0);
+    assert_eq!(c1["params"]["base"], serde_json::json!([0.0, 0.0, 4.0]));
+    assert_eq!(c1["params"]["axis"], serde_json::json!([1.0, 0.0, 0.0]));
+    let c2 = cyl("CABLE_C2_seg1");
+    assert_eq!(c2["params"]["height"], 113.137);
+    assert_eq!(c2["params"]["base"], serde_json::json!([120.0, 0.0, 4.0]));
+    assert_eq!(
+        c2["params"]["axis"],
+        serde_json::json!([0.707106781, 0.707106781, 0.0])
+    );
+    let c3 = cyl("CABLE_C3_seg1");
+    assert_eq!(c3["params"]["height"], 113.137);
+    assert_eq!(c3["params"]["base"], serde_json::json!([120.0, 0.0, 4.0]));
+    assert_eq!(
+        c3["params"]["axis"],
+        serde_json::json!([0.707106781, -0.707106781, 0.0])
+    );
+
+    // Connector blocks rotate to the diagonal exit directions: P1 exits toward
+    // S1 along (-1,-1) = -135 deg, P2 along (-1,+1) = +135 deg.
+    let move_of = |name: &str| {
+        commands
+            .iter()
+            .find(|c| c["command"] == "solid.move" && c["params"]["bodies"][0] == name)
+            .unwrap()
+    };
+    let p1_move = move_of("CONN_P1");
+    assert_eq!(p1_move["params"]["angle"], -135.0);
+    assert_eq!(
+        p1_move["params"]["translate"],
+        serde_json::json!([203.536, 83.536, 4.0])
+    );
+    let p2_move = move_of("CONN_P2");
+    assert_eq!(p2_move["params"]["angle"], 135.0);
+    assert_eq!(
+        p2_move["params"]["translate"],
+        serde_json::json!([203.536, -83.536, 4.0])
+    );
+
+    let splice = commands
+        .iter()
+        .find(|c| c["params"]["body_name"] == "SPLICE_S1")
+        .unwrap();
+    assert_eq!(splice["command"], "solid.sphere");
+    assert_eq!(splice["params"]["radius"], 5.5);
+    assert_eq!(
+        splice["params"]["center"],
+        serde_json::json!([120.0, 0.0, 5.5])
+    );
+
+    let text = model_script_json(&r).to_lowercase();
+    for banned in ["pin", "cavity", "terminal", "wire"] {
+        assert!(
+            !text.contains(banned),
+            "Y-branch script must not mention {banned:?}"
+        );
+    }
+}
+
+#[test]
 fn multicore_and_shielded_scripts_are_simple_too() {
     for name in ["shielded-pair", "multicore"] {
         let r = example(name);
@@ -258,18 +343,29 @@ fn end_to_end_export_when_solidcraft_is_installed() {
         return;
     };
     assert!(sc.version().starts_with("0.45"), "{}", sc.version());
-    let r = example("branch");
-    let out = std::env::temp_dir().join(format!("harness-solidcraft-test-{}", std::process::id()));
-    let _ = std::fs::remove_dir_all(&out);
-    let files = sc.export_resolved(&r, &out).expect("export branch model");
-    assert!(files.script.is_file());
-    assert!(files.stl.is_file());
-    assert!(files.design.is_file());
-    assert!(files.png.is_file());
-    assert_eq!(files.bodies, 7);
-    assert!(std::fs::metadata(&files.stl).unwrap().len() > 1000);
-    assert!(std::fs::metadata(&files.png).unwrap().len() > 1000);
-    let text = std::fs::read_to_string(&files.script).unwrap();
-    assert!(!text.to_lowercase().contains("pin"));
-    let _ = std::fs::remove_dir_all(&out);
+    for name in ["branch", "y-branch"] {
+        let r = example(name);
+        let out = std::env::temp_dir().join(format!(
+            "harness-solidcraft-test-{}-{name}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&out);
+        let files = sc.export_resolved(&r, &out).expect("export model");
+        assert!(files.script.is_file(), "{name}");
+        assert!(files.stl.is_file(), "{name}");
+        assert!(files.design.is_file(), "{name}");
+        assert!(files.png.is_file(), "{name}");
+        assert_eq!(files.bodies, 7, "{name}");
+        assert!(
+            std::fs::metadata(&files.stl).unwrap().len() > 1000,
+            "{name}"
+        );
+        assert!(
+            std::fs::metadata(&files.png).unwrap().len() > 1000,
+            "{name}"
+        );
+        let text = std::fs::read_to_string(&files.script).unwrap();
+        assert!(!text.to_lowercase().contains("pin"), "{name}");
+        let _ = std::fs::remove_dir_all(&out);
+    }
 }

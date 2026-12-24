@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="210.0mm" viewBox="0 0 297.00 210.00">
+<title>Cable schedule — 02-cable-schedule</title>
+<rect x="0" y="0" width="297.00" height="210.00" fill="#ffffff"/>
+<text x="15.000" y="105.645" font-family="Arial, Helvetica, sans-serif" font-size="4.000" font-weight="bold" text-anchor="start" fill="#111111">Cable schedule</text>
+<text x="15.000" y="111.645" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">All dimensions in mm. Cut = route + both end allowances rounded up; bend R = required minimum bend radius.</text>
+<polygon points="15.000,139.645 265.000,139.645 265.000,117.645 15.000,117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="117.645" x2="265.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="123.145" x2="265.000" y2="123.145" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="128.645" x2="265.000" y2="128.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="134.145" x2="265.000" y2="134.145" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="139.645" x2="265.000" y2="139.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="139.645" x2="15.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="29.000" y1="139.645" x2="29.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="42.000" y1="139.645" x2="42.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="55.000" y1="139.645" x2="55.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="72.000" y1="139.645" x2="72.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="87.000" y1="139.645" x2="87.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="106.000" y1="139.645" x2="106.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="122.000" y1="139.645" x2="122.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="137.000" y1="139.645" x2="137.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="179.000" y1="139.645" x2="179.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.000" y1="139.645" x2="225.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="265.000" y1="139.645" x2="265.000" y2="117.645" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Cable</text>
+<text x="30.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">From</text>
+<text x="43.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">To</text>
+<text x="56.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Route mm</text>
+<text x="73.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Cut mm</text>
+<text x="88.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Bundle OD</text>
+<text x="107.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Draw OD</text>
+<text x="123.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Bend R</text>
+<text x="138.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Covering</text>
+<text x="180.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Shield</text>
+<text x="226.500" y="121.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="bold" text-anchor="start" fill="#111111">Twists</text>
+<text x="16.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">C1</text>
+<text x="30.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">J1</text>
+<text x="43.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">S1</text>
+<text x="56.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">120.0</text>
+<text x="73.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">170.0</text>
+<text x="88.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">2.92</text>
+<text x="107.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">8.0</text>
+<text x="123.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">24.0</text>
+<text x="138.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">Braided sleeving, 8 mm</text>
+<text x="180.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">none</text>
+<text x="226.500" y="126.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">none</text>
+<text x="16.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">C2</text>
+<text x="30.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">S1</text>
+<text x="43.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">P1</text>
+<text x="56.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">113.1</text>
+<text x="73.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">164.0</text>
+<text x="88.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">2.92</text>
+<text x="107.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">8.0</text>
+<text x="123.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">24.0</text>
+<text x="138.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">Braided sleeving, 8 mm</text>
+<text x="180.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">none</text>
+<text x="226.500" y="132.200" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">none</text>
+<text x="16.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">C3</text>
+<text x="30.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">S1</text>
+<text x="43.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">P2</text>
+<text x="56.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">113.1</text>
+<text x="73.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">164.0</text>
+<text x="88.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">2.92</text>
+<text x="107.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">8.0</text>
+<text x="123.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">24.0</text>
+<text x="138.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">Braided sleeving, 8 mm</text>
+<text x="180.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">none</text>
+<text x="226.500" y="137.700" font-family="Arial, Helvetica, sans-serif" font-size="2.300" font-weight="normal" text-anchor="start" fill="#111111">none</text>
+<polygon points="5.000,205.000 292.000,205.000 292.000,5.000 5.000,5.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="102.000,200.000 287.000,200.000 287.000,155.000 102.000,155.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102.000" y1="171.500" x2="287.000" y2="171.500" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102.000" y1="180.000" x2="287.000" y2="180.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102.000" y1="188.500" x2="287.000" y2="188.500" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105.000" y="163.000" font-family="Arial, Helvetica, sans-serif" font-size="4.000" font-weight="bold" text-anchor="start" fill="#111111">Y Branch Harness</text>
+<text x="105.000" y="169.700" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="normal" text-anchor="start" fill="#111111">Cable schedule</text>
+<text x="105.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Scale 1:1</text>
+<text x="142.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Units: mm</text>
+<text x="187.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Rev: A</text>
+<text x="230.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Tol: see notes</text>
+<text x="105.000" y="186.000" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Sheet: 02-cable-schedule</text>
+<text x="220.000" y="186.000" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Date: 2026-12-24</text>
+<text x="105.000" y="195.500" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#111111">Generated by harness — verify before manufacture</text>
+<text x="15.000" y="154.000" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">1. Dimensions in mm. Cut lengths are rounded up to 1 mm</text>
+<text x="15.000" y="157.300" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   after end allowances; tolerance ±5 mm unless noted.</text>
+<text x="15.000" y="160.600" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">2. Nailboard is 1:1 in model space; do not scale it — use</text>
+<text x="15.000" y="163.900" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   the wire list for cut lengths.</text>
+<text x="15.000" y="167.200" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">3. Branch cables C2 and C3 leave splice S1 at 45 degrees</text>
+<text x="15.000" y="170.500" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   above and below the trunk axis (Y branch).</text>
+<text x="15.000" y="173.800" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">4. Each wire is cut per cable segment; wires with the same</text>
+<text x="15.000" y="177.100" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   net and splice id are joined at that splice.</text>
+<text x="15.000" y="180.400" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">5. Confirm connector and terminal ratings against the part</text>
+<text x="15.000" y="183.700" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   datasheets before production.</text>
+</svg>

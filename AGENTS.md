@@ -38,6 +38,9 @@ cargo run -p harness-cli -- build examples/multicore --out examples/multicore/ou
 cargo run -p harness-cli -- check examples/branch
 cargo run -p harness-cli -- build examples/branch --out examples/branch/out --3d
 cargo run -p harness-cli -- model3d examples/branch --out examples/branch/out/3d
+cargo run -p harness-cli -- check examples/y-branch
+cargo run -p harness-cli -- build examples/y-branch --out examples/y-branch/out --3d
+cargo run -p harness-cli -- model3d examples/y-branch --out examples/y-branch/out/3d
 
 # Edit ops (test on a temporary copy so examples/ sources stay unchanged)
 Copy-Item -Recurse examples/demo "$env:TEMP\harness-edit-demo"
@@ -126,7 +129,9 @@ stderr can make PowerShell report a nonzero exit even when cargo succeeded — c
   wrapper in `main.rs`, and a tool in `harness-mcp/src/lib.rs` with tests.
 - CSV output is plain UTF-8 CSV with headers; `wire-list.csv` and `bom.csv` formats are
   asserted in `crates/harness-core/tests/demo.rs`.
-- No git repository in this workspace; nothing is committed automatically.
+- This workspace is a git repository; generated files are rebuilt from sources and
+  nothing is committed automatically. Example reference outputs under
+  `examples/*/out/{cad/*.dxf,svg,3d}` are tracked; other `out/` files stay ignored.
 
 ## Constraints / current decisions
 
@@ -137,8 +142,10 @@ stderr can make PowerShell report a nonzero exit even when cargo succeeded — c
   groups, shields/drain wires and multi-core jacketed cable parts (`library.cables`,
   `cable.part`, `wire.core`, E018/E067/E068/I003, cable BOM per metre); (3) splices &
   branches (`splices:`, splice ids in cable `from`/`to` and wire endpoints, E072/E073/W012,
-  segment-wise cuts, splice markers/notes, splice-joint BOM rows); (4) simplified SolidCraft
-  3D (`model3d`, `build --3d`). Examples: `demo`, `shielded-pair`, `multicore`, `branch`.
+  segment-wise cuts, splice markers/notes, splice-joint BOM rows), including 90-degree
+  T branches (`examples/branch`) and 45-degree Y branches (`examples/y-branch`) through
+  ordinary 2D route polylines; (4) simplified SolidCraft 3D (`model3d`, `build --3d`).
+  Examples: `demo`, `shielded-pair`, `multicore`, `branch`, `y-branch`.
 - Not implemented: wire `via:` waypoints, splice/ferrule library part selection (generic
   `splice-joint` BOM rows), barcode/2D-code label layout, live distributor ordering, 3D
   pins/cavity detail (explicitly excluded by the user).
