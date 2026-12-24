@@ -1,0 +1,144 @@
+[
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "CONN_J1",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 8.0,
+      "length": 10.0,
+      "name": "Connector J1 body",
+      "width": 15.0
+    }
+  },
+  {
+    "command": "solid.move",
+    "params": {
+      "angle": 0.0,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        "CONN_J1"
+      ],
+      "name": "Place connector J1",
+      "translate": [
+        -5.0,
+        0.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "CONN_P1",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 8.0,
+      "length": 10.0,
+      "name": "Connector P1 body",
+      "width": 15.0
+    }
+  },
+  {
+    "command": "solid.move",
+    "params": {
+      "angle": -90.0,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        "CONN_P1"
+      ],
+      "name": "Place connector P1",
+      "translate": [
+        140.0,
+        65.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "base": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "body_name": "CABLE_C1_seg1",
+      "height": 140.0,
+      "name": "Cable C1 straight 1",
+      "radius": 4.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "base": [
+        140.0,
+        0.0,
+        4.0
+      ],
+      "body_name": "CABLE_C1_seg2",
+      "height": 60.0,
+      "name": "Cable C1 straight 2",
+      "radius": 4.0
+    }
+  },
+  {
+    "command": "solid.sphere",
+    "params": {
+      "body_name": "CABLE_C1_elbow1",
+      "center": [
+        140.0,
+        0.0,
+        4.0
+      ],
+      "name": "Cable C1 bend 1",
+      "radius": 4.0
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "bodies": [
+        "CONN_J1",
+        "CONN_P1"
+      ],
+      "color": "#1f2937"
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "bodies": [
+        "CABLE_C1_seg1",
+        "CABLE_C1_seg2",
+        "CABLE_C1_elbow1"
+      ],
+      "color": "#2563eb"
+    }
+  }
+]

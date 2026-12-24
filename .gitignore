@@ -1,7 +1,14 @@
 # Rust build artifacts
 /target/
 
-# Generated outputs (rebuild with `harness build` / `harness model3d`)
+# Generated outputs (rebuild with `harness build` / `harness model3d`).
+# Example DXF drawings, SVG sheets and 3D models are committed as reference
+# outputs under examples/*/out/{cad,svg,3d}; other output files stay ignored.
 /out/
-examples/*/out/
+examples/*/out/*
+!examples/*/out/cad/
+examples/*/out/cad/*
+!examples/*/out/cad/*.dxf
+!examples/*/out/svg/
+!examples/*/out/3d/
 *.bak

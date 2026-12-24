@@ -1,0 +1,6778 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$EXTMIN
+ 10
+5.0
+ 20
+5.0
+ 30
+0.0
+  9
+$EXTMAX
+ 10
+292.0
+ 20
+205.0
+ 30
+0.0
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+297.0
+ 20
+210.0
+  9
+$SNAPUNIT
+ 10
+0.5
+ 20
+0.5
+  9
+$GRIDUNIT
+ 10
+0.5
+ 20
+0.5
+  9
+$FILLMODE
+ 70
+1
+  9
+$MIRRTEXT
+ 70
+0
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+0.2
+  9
+$TEXTSTYLE
+  7
+Standard
+  9
+$CTABLESTYLE
+  7
+Standard
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMSTYLE
+  2
+Standard
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+0
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$FILLETRAD
+ 40
+0.0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$CELWEIGHT
+370
+-1
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+0
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$REGENMODE
+ 70
+1
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$DIMASZ
+ 40
+0.18
+  9
+$DIMEXO
+ 40
+0.0625
+  9
+$DIMEXE
+ 40
+0.18
+  9
+$DIMTXT
+ 40
+0.18
+  9
+$DIMGAP
+ 40
+0.09
+  9
+$DIMDEC
+ 70
+4
+  9
+$DIMADEC
+ 70
+0
+  9
+$DIMLFAC
+ 40
+1.0
+  9
+$DIMTAD
+ 70
+0
+  9
+$DIMTIH
+ 70
+1
+  9
+$DIMTOH
+ 70
+1
+  9
+$DIMBLK
+  1
+
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMTXSTY
+  7
+Standard
+  9
+$DIMPOST
+  1
+
+  9
+$DIMCEN
+ 40
+0.09
+  9
+$DIMZIN
+ 70
+0
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMDLI
+ 40
+0.38
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDSEP
+ 70
+46
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTDEC
+ 70
+4
+  9
+$DIMTFAC
+ 40
+1.0
+  9
+$DIMTZIN
+ 70
+0
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTF
+ 40
+25.4
+  9
+$DIMALTD
+ 70
+2
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMTOFL
+ 70
+0
+  9
+$DIMTMOVE
+ 70
+0
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTOLJ
+ 70
+1
+  9
+$DIMAZIN
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMJOGANG
+ 40
+0.7853981633974483
+  9
+$HANDSEED
+  5
+11E6
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+11BF
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+11C0
+330
+11BF
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+148.5
+ 22
+105.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+220.00000000000003
+ 41
+1.6
+ 42
+50.0
+ 50
+0.0
+ 51
+0.0
+ 74
+3
+ 65
+1
+110
+0.0
+120
+0.0
+130
+0.0
+111
+1.0
+121
+0.0
+131
+0.0
+112
+0.0
+122
+1.0
+132
+0.0
+ 79
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+11C1
+330
+0
+100
+AcDbSymbolTable
+ 70
+4
+  0
+LTYPE
+  5
+11C2
+330
+11C1
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+-0.0
+  0
+LTYPE
+  5
+11C3
+330
+11C1
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+-0.0
+  0
+LTYPE
+  5
+11C4
+330
+11C1
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+-0.0
+  0
+LTYPE
+  5
+11C5
+330
+11C1
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __
+ 72
+65
+ 73
+2
+ 40
+4.5
+ 49
+3.0
+ 74
+0
+ 49
+-1.5
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+11C6
+330
+0
+100
+AcDbSymbolTable
+ 70
+11
+  0
+LAYER
+  5
+11C7
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-OUTLINE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11C8
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-CENTER
+ 70
+0
+ 62
+4
+  6
+DASHED
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11C9
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-CONNECTOR
+ 70
+0
+ 62
+5
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11CA
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-CAVITY
+ 70
+0
+ 62
+5
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11CB
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-TEXT
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11CC
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-DIM
+ 70
+0
+ 62
+8
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11CD
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-TITLE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11CE
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-TABLE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11CF
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+HARNESS-NOTES
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11D0
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+11BC
+  0
+LAYER
+  5
+11D1
+330
+11C6
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+11BC
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+11D2
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+STYLE
+  5
+11D3
+330
+11D2
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+0.2
+  3
+txt
+  4
+
+1001
+CADCRAFT
+1000
+FONT
+1000
+CADCraft Stroke
+  0
+STYLE
+  5
+11D4
+330
+11D2
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ARIAL
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+0.2
+  3
+arial.ttf
+  4
+
+  0
+STYLE
+  5
+11D5
+330
+11D2
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ARIALBD
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+0.2
+  3
+arialbd.ttf
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+11D6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+11D7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+11D8
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+APPID
+  5
+11D9
+330
+11D8
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+11DA
+330
+11D8
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+CADCRAFT
+ 70
+0
+  0
+APPID
+  5
+11DB
+330
+11D8
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+AcadAnnotative
+ 70
+0
+  0
+APPID
+  5
+11DC
+330
+11D8
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+AcCmTransparency
+ 70
+0
+  0
+APPID
+  5
+11DD
+330
+11D8
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+AcAecLayerStandard
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+11DE
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+100
+AcDbDimStyleTable
+ 71
+0
+  0
+DIMSTYLE
+105
+11DF
+330
+11DE
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+  3
+
+ 40
+1.0
+ 41
+0.18
+ 42
+0.0625
+ 43
+0.38
+ 44
+0.18
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+140
+0.18
+141
+0.09
+142
+0.0
+143
+25.4
+144
+1.0
+146
+1.0
+147
+0.09
+148
+0.0
+ 71
+0
+ 72
+0
+ 73
+1
+ 74
+1
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+170
+0
+171
+2
+176
+0
+177
+0
+178
+0
+179
+0
+271
+4
+272
+4
+273
+2
+275
+0
+276
+0
+277
+2
+278
+46
+280
+0
+284
+0
+285
+0
+340
+11D3
+ 79
+0
+145
+0.0
+172
+0
+174
+0
+175
+0
+279
+0
+281
+0
+282
+0
+283
+1
+289
+3
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+11E0
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+  0
+BLOCK_RECORD
+  5
+119D
+330
+11E0
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+11BD
+  0
+BLOCK_RECORD
+  5
+119E
+330
+11E0
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+11BE
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+11E1
+330
+119D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+11E2
+330
+119D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+11E3
+330
+119E
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+11E4
+330
+119E
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+TEXT
+  5
+100
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TEXT
+100
+AcDbText
+ 10
+15.0
+ 20
+137.355
+ 30
+0.0
+ 40
+4.0
+  1
+Bill of materials
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+101
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TEXT
+100
+AcDbText
+ 10
+15.0
+ 20
+131.355
+ 30
+0.0
+ 40
+2.4
+  1
+Library ratings and sourcing data are defaults; confirm against the part datasheet and distributor before ordering.
+  7
+ARIAL
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+102
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+15.0
+ 20
+70.355
+ 10
+240.0
+ 20
+70.355
+ 10
+240.0
+ 20
+125.355
+ 10
+15.0
+ 20
+125.355
+  0
+LINE
+  5
+103
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+125.355
+ 30
+0.0
+ 11
+240.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+104
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+119.855
+ 30
+0.0
+ 11
+240.0
+ 21
+119.855
+ 31
+0.0
+  0
+LINE
+  5
+105
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+114.355
+ 30
+0.0
+ 11
+240.0
+ 21
+114.355
+ 31
+0.0
+  0
+LINE
+  5
+106
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+108.855
+ 30
+0.0
+ 11
+240.0
+ 21
+108.855
+ 31
+0.0
+  0
+LINE
+  5
+107
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+103.355
+ 30
+0.0
+ 11
+240.0
+ 21
+103.355
+ 31
+0.0
+  0
+LINE
+  5
+108
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+97.855
+ 30
+0.0
+ 11
+240.0
+ 21
+97.855
+ 31
+0.0
+  0
+LINE
+  5
+109
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+92.355
+ 30
+0.0
+ 11
+240.0
+ 21
+92.355
+ 31
+0.0
+  0
+LINE
+  5
+10A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+86.855
+ 30
+0.0
+ 11
+240.0
+ 21
+86.855
+ 31
+0.0
+  0
+LINE
+  5
+10B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+81.355
+ 30
+0.0
+ 11
+240.0
+ 21
+81.355
+ 31
+0.0
+  0
+LINE
+  5
+10C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+75.855
+ 30
+0.0
+ 11
+240.0
+ 21
+75.855
+ 31
+0.0
+  0
+LINE
+  5
+10D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+70.355
+ 30
+0.0
+ 11
+240.0
+ 21
+70.355
+ 31
+0.0
+  0
+LINE
+  5
+10E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+15.0
+ 20
+70.355
+ 30
+0.0
+ 11
+15.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+10F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+25.0
+ 20
+70.355
+ 30
+0.0
+ 11
+25.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+110
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+43.0
+ 20
+70.355
+ 30
+0.0
+ 11
+43.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+111
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+71.0
+ 20
+70.355
+ 30
+0.0
+ 11
+71.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+112
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+121.0
+ 20
+70.355
+ 30
+0.0
+ 11
+121.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+113
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+129.0
+ 20
+70.355
+ 30
+0.0
+ 11
+129.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+114
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+138.0
+ 20
+70.355
+ 30
+0.0
+ 11
+138.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+115
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+152.0
+ 20
+70.355
+ 30
+0.0
+ 11
+152.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+116
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+176.0
+ 20
+70.355
+ 30
+0.0
+ 11
+176.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+117
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+190.0
+ 20
+70.355
+ 30
+0.0
+ 11
+190.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+118
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+202.0
+ 20
+70.355
+ 30
+0.0
+ 11
+202.0
+ 21
+125.355
+ 31
+0.0
+  0
+LINE
+  5
+119
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbLine
+ 10
+240.0
+ 20
+70.355
+ 30
+0.0
+ 11
+240.0
+ 21
+125.355
+ 31
+0.0
+  0
+TEXT
+  5
+11A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Item
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+11B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Category
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+11C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Part
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+11D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Description
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+11E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Qty
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+11F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Unit
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+120
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Length...
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+121
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+MPN
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+122
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Distri...
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+123
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Unit ...
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+124
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+121.8
+ 30
+0.0
+ 40
+2.3
+  1
+Notes
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+125
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+126
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+Connector
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+127
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+molex-43025-0400
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+128
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+Molex Micro-Fit 3.0 receptacle,...
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+129
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+12A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+ea
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+12B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+12C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+12D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+12E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+12F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+116.3
+ 30
+0.0
+ 40
+2.3
+  1
+J1 - Controller recepta...
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+130
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+2
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+131
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+Connector
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+132
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+molex-43020-0400
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+133
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+Molex Micro-Fit 3.0 plug, 4 cir...
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+134
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+135
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+ea
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+136
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+137
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+138
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+139
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+13A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+110.8
+ 30
+0.0
+ 40
+2.3
+  1
+P1 - Sensor plug
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+13B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+3
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+13C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+Terminal
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+13D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+molex-43030-0001
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+13E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+Molex Micro-Fit crimp terminal,...
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+13F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+4
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+140
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+ea
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+141
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+142
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+143
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+144
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+145
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+105.3
+ 30
+0.0
+ 40
+2.3
+  1
+J1: cavities 1, 2, 3, 4
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+146
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+4
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+147
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+Terminal
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+148
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+molex-43030-0001
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+149
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+Molex Micro-Fit crimp terminal,...
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+14A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+4
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+14B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+ea
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+14C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+14D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+14E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+14F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+150
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+99.8
+ 30
+0.0
+ 40
+2.3
+  1
+P1: cavities 1, 2, 3, 4
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+151
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+5
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+152
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+Wire
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+153
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+pvc-awg22
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+154
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+PVC hook-up wire, 22 AWG - red
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+155
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+156
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+pcs
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+157
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+250.0
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+158
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+159
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+15A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+15B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+94.3
+ 30
+0.0
+ 40
+2.3
+  1
+W1 (red)
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+15C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+6
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+15D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+Wire
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+15E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+pvc-awg22
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+15F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+PVC hook-up wire, 22 AWG - black
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+160
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+161
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+pcs
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+162
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+250.0
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+163
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+164
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+165
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+166
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+88.8
+ 30
+0.0
+ 40
+2.3
+  1
+W2 (black)
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+167
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+7
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+168
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+Wire
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+169
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+pvc-awg22
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+16A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+PVC hook-up wire, 22 AWG - white
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+16B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+16C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+pcs
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+16D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+250.0
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+16E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+16F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+170
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+171
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+83.3
+ 30
+0.0
+ 40
+2.3
+  1
+W3 (white)
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+172
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+8
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+173
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+Wire
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+174
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+pvc-awg22
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+175
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+PVC hook-up wire, 22 AWG - blue
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+176
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+177
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+pcs
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+178
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+250.0
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+179
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+17A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+17B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+17C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+77.8
+ 30
+0.0
+ 40
+2.3
+  1
+W4 (blue)
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+17D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+16.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+9
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+17E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+26.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+Covering
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+17F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+44.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+braided-sleeve-8
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+180
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+72.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+Braided sleeving, 8 mm
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+181
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+122.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+182
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+130.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+pcs
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+183
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+139.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+200.0
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+184
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+153.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+185
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+177.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+186
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+191.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+187
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TABLE
+100
+AcDbText
+ 10
+203.5
+ 20
+72.3
+ 30
+0.0
+ 40
+2.3
+  1
+C1: sleeve (200.0 mm ro...
+  7
+ARIAL
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+188
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+5.0
+ 20
+5.0
+ 10
+292.0
+ 20
+5.0
+ 10
+292.0
+ 20
+205.0
+ 10
+5.0
+ 20
+205.0
+  0
+LWPOLYLINE
+  5
+189
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+102.0
+ 20
+10.0
+ 10
+287.0
+ 20
+10.0
+ 10
+287.0
+ 20
+55.0
+ 10
+102.0
+ 20
+55.0
+  0
+LINE
+  5
+18A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbLine
+ 10
+102.0
+ 20
+38.5
+ 30
+0.0
+ 11
+287.0
+ 21
+38.5
+ 31
+0.0
+  0
+LINE
+  5
+18B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbLine
+ 10
+102.0
+ 20
+30.0
+ 30
+0.0
+ 11
+287.0
+ 21
+30.0
+ 31
+0.0
+  0
+LINE
+  5
+18C
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbLine
+ 10
+102.0
+ 20
+21.5
+ 30
+0.0
+ 11
+287.0
+ 21
+21.5
+ 31
+0.0
+  0
+TEXT
+  5
+18D
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+105.0
+ 20
+47.0
+ 30
+0.0
+ 40
+4.0
+  1
+Demo CAN Harness
+  7
+ARIALBD
+100
+AcDbText
+  0
+TEXT
+  5
+18E
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+105.0
+ 20
+40.3
+ 30
+0.0
+ 40
+3.0
+  1
+Bill of materials
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+18F
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+105.0
+ 20
+32.3
+ 30
+0.0
+ 40
+2.5
+  1
+Scale 1:1
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+190
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+142.0
+ 20
+32.3
+ 30
+0.0
+ 40
+2.5
+  1
+Units: mm
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+191
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+187.0
+ 20
+32.3
+ 30
+0.0
+ 40
+2.5
+  1
+Rev: A
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+192
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+230.0
+ 20
+32.3
+ 30
+0.0
+ 40
+2.5
+  1
+Tol: see notes
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+193
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+105.0
+ 20
+24.0
+ 30
+0.0
+ 40
+2.5
+  1
+Sheet: 04-bom
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+194
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+220.0
+ 20
+24.0
+ 30
+0.0
+ 40
+2.5
+  1
+Date: 2026-12-18
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+195
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-TITLE
+100
+AcDbText
+ 10
+105.0
+ 20
+14.5
+ 30
+0.0
+ 40
+2.2
+  1
+Generated by harness - verify before manufacture
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+196
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-NOTES
+100
+AcDbText
+ 10
+15.0
+ 20
+56.0
+ 30
+0.0
+ 40
+2.2
+  1
+1. Dimensions in mm. Cut lengths are rounded up to 1 mm
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+197
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-NOTES
+100
+AcDbText
+ 10
+15.0
+ 20
+52.7
+ 30
+0.0
+ 40
+2.2
+  1
+   after end allowances; tolerance %%p5 mm unless noted.
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+198
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-NOTES
+100
+AcDbText
+ 10
+15.0
+ 20
+49.4
+ 30
+0.0
+ 40
+2.2
+  1
+2. Nailboard is 1:1 in model space; do not scale it - use
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+199
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-NOTES
+100
+AcDbText
+ 10
+15.0
+ 20
+46.1
+ 30
+0.0
+ 40
+2.2
+  1
+   the wire list for cut lengths.
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+19A
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-NOTES
+100
+AcDbText
+ 10
+15.0
+ 20
+42.8
+ 30
+0.0
+ 40
+2.2
+  1
+3. Confirm connector and terminal ratings against the part
+  7
+ARIAL
+100
+AcDbText
+  0
+TEXT
+  5
+19B
+330
+119D
+100
+AcDbEntity
+  8
+HARNESS-NOTES
+100
+AcDbText
+ 10
+15.0
+ 20
+39.5
+ 30
+0.0
+ 40
+2.2
+  1
+   datasheets before production.
+  7
+ARIAL
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+11A3
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_GROUP
+350
+11A4
+  3
+ACAD_LAYOUT
+350
+11A5
+  3
+ACAD_MLEADERSTYLE
+350
+11E5
+  3
+ACAD_MLINESTYLE
+350
+119F
+  3
+ACAD_PLOTSTYLENAME
+350
+11BB
+  3
+ACAD_TABLESTYLE
+350
+11A6
+  3
+CADCRAFT_HANDSEED
+350
+11A7
+  3
+CADCRAFT_MLEADERSTYLE
+350
+11A8
+  3
+ACAD_SCALELIST
+350
+11A9
+  0
+DICTIONARY
+  5
+11A4
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+11E5
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+11A2
+  0
+MLEADERSTYLE
+  5
+11A2
+102
+{ACAD_REACTORS
+330
+11E5
+102
+}
+330
+11E5
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+340
+11C2
+ 92
+-2
+290
+1
+ 42
+0.09
+291
+1
+ 43
+0.36
+  3
+
+ 44
+0.18
+300
+
+342
+11D3
+174
+1
+178
+1
+175
+1
+176
+0
+ 93
+-1056964608
+ 45
+0.18
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+293
+1
+141
+0.0
+294
+1
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+0.125
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+119F
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  3
+STANDARD
+350
+11A0
+  0
+MLINESTYLE
+  5
+11A0
+102
+{ACAD_REACTORS
+330
+119F
+102
+}
+330
+119F
+100
+AcDbMlineStyle
+  2
+STANDARD
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+DICTIONARY
+  5
+11A6
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+11A1
+  0
+TABLESTYLE
+  5
+11A1
+102
+{ACAD_REACTORS
+330
+11A6
+102
+}
+330
+11A6
+100
+AcDbTableStyle
+  3
+
+ 70
+0
+ 71
+0
+ 40
+0.06
+ 41
+0.06
+280
+0
+281
+0
+  7
+Standard
+140
+0.18
+170
+4
+ 62
+0
+ 63
+7
+283
+0
+274
+-2
+275
+-2
+276
+-2
+277
+-2
+278
+-2
+279
+-2
+284
+1
+285
+1
+286
+1
+287
+1
+288
+1
+289
+1
+ 64
+0
+ 65
+0
+ 66
+0
+ 67
+0
+ 68
+0
+ 69
+0
+  7
+Standard
+140
+0.18
+170
+5
+ 62
+0
+ 63
+7
+283
+0
+274
+-2
+275
+-2
+276
+-2
+277
+-2
+278
+-2
+279
+-2
+284
+1
+285
+1
+286
+1
+287
+1
+288
+1
+289
+1
+ 64
+0
+ 65
+0
+ 66
+0
+ 67
+0
+ 68
+0
+ 69
+0
+  7
+Standard
+140
+0.252
+170
+5
+ 62
+0
+ 63
+7
+283
+0
+274
+-2
+275
+-2
+276
+-2
+277
+-2
+278
+-2
+279
+-2
+284
+1
+285
+1
+286
+1
+287
+1
+288
+1
+289
+1
+ 64
+0
+ 65
+0
+ 66
+0
+ 67
+0
+ 68
+0
+ 69
+0
+  0
+ACDBDICTIONARYWDFLT
+  5
+11BB
+102
+{ACAD_REACTORS
+330
+11A3
+102
+}
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+11BC
+100
+AcDbDictionaryWithDefault
+340
+11BC
+  0
+ACDBPLACEHOLDER
+  5
+11BC
+102
+{ACAD_REACTORS
+330
+11BB
+102
+}
+330
+11BB
+  0
+XRECORD
+  5
+11A7
+102
+{ACAD_REACTORS
+330
+11A3
+102
+}
+330
+11A3
+100
+AcDbXrecord
+280
+1
+  1
+19C
+  0
+XRECORD
+  5
+11A8
+102
+{ACAD_REACTORS
+330
+11A3
+102
+}
+330
+11A3
+100
+AcDbXrecord
+280
+1
+  1
+Standard
+  0
+DICTIONARY
+  5
+11A9
+102
+{ACAD_REACTORS
+330
+11A3
+102
+}
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  3
+S0
+350
+11AA
+  3
+S1
+350
+11AB
+  3
+S2
+350
+11AC
+  3
+S3
+350
+11AD
+  3
+S4
+350
+11AE
+  3
+S5
+350
+11AF
+  3
+S6
+350
+11B0
+  3
+S7
+350
+11B1
+  3
+S8
+350
+11B2
+  3
+S9
+350
+11B3
+  3
+S10
+350
+11B4
+  3
+S11
+350
+11B5
+  3
+S12
+350
+11B6
+  3
+S13
+350
+11B7
+  3
+S14
+350
+11B8
+  3
+S15
+350
+11B9
+  3
+S16
+350
+11BA
+  0
+SCALE
+  5
+11AA
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:1
+140
+1.0
+141
+1.0
+290
+1
+  0
+SCALE
+  5
+11AB
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:2
+140
+1.0
+141
+2.0
+290
+0
+  0
+SCALE
+  5
+11AC
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:4
+140
+1.0
+141
+4.0
+290
+0
+  0
+SCALE
+  5
+11AD
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:5
+140
+1.0
+141
+5.0
+290
+0
+  0
+SCALE
+  5
+11AE
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:8
+140
+1.0
+141
+8.0
+290
+0
+  0
+SCALE
+  5
+11AF
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:10
+140
+1.0
+141
+10.0
+290
+0
+  0
+SCALE
+  5
+11B0
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:16
+140
+1.0
+141
+16.0
+290
+0
+  0
+SCALE
+  5
+11B1
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:20
+140
+1.0
+141
+20.0
+290
+0
+  0
+SCALE
+  5
+11B2
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:30
+140
+1.0
+141
+30.0
+290
+0
+  0
+SCALE
+  5
+11B3
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:40
+140
+1.0
+141
+40.0
+290
+0
+  0
+SCALE
+  5
+11B4
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:50
+140
+1.0
+141
+50.0
+290
+0
+  0
+SCALE
+  5
+11B5
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+1:100
+140
+1.0
+141
+100.0
+290
+0
+  0
+SCALE
+  5
+11B6
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+2:1
+140
+2.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+11B7
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+4:1
+140
+4.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+11B8
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+8:1
+140
+8.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+11B9
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+10:1
+140
+10.0
+141
+1.0
+290
+0
+  0
+SCALE
+  5
+11BA
+102
+{ACAD_REACTORS
+330
+11A9
+102
+}
+330
+11A9
+100
+AcDbScale
+ 70
+0
+300
+100:1
+140
+100.0
+141
+1.0
+290
+0
+  0
+DICTIONARY
+  5
+11A5
+330
+11A3
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+11BD
+  3
+Layout1
+350
+11BE
+  0
+LAYOUT
+  5
+11BD
+330
+11A5
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+ANSI_A_(8.50_x_11.00_Inches)
+  6
+
+ 40
+6.35
+ 41
+6.35
+ 42
+6.35
+ 43
+6.35
+ 44
+215.9
+ 45
+279.4
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1712
+ 72
+1
+ 73
+1
+ 74
+1
+  7
+
+ 75
+0
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+12.0
+ 21
+9.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+0.0
+ 24
+0.0
+ 34
+0.0
+ 15
+0.0
+ 25
+0.0
+ 35
+0.0
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+119D
+1001
+CADCRAFT
+1000
+PSUNITS
+1002
+{
+1070
+2
+1002
+}
+  0
+LAYOUT
+  5
+11BE
+330
+11A5
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+ANSI_A_(8.50_x_11.00_Inches)
+  6
+
+ 40
+6.35
+ 41
+6.35
+ 42
+6.35
+ 43
+6.35
+ 44
+215.9
+ 45
+279.4
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+688
+ 72
+1
+ 73
+1
+ 74
+5
+  7
+
+ 75
+16
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+12.0
+ 21
+9.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+0.0
+ 24
+0.0
+ 34
+0.0
+ 15
+0.0
+ 25
+0.0
+ 35
+0.0
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+119E
+1001
+CADCRAFT
+1000
+PSUNITS
+1002
+{
+1070
+2
+1002
+}
+  0
+ENDSEC
+  0
+EOF

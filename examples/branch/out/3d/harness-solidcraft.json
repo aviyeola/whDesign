@@ -1,0 +1,208 @@
+[
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "CONN_J1",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 8.0,
+      "length": 10.0,
+      "name": "Connector J1 body",
+      "width": 9.0
+    }
+  },
+  {
+    "command": "solid.move",
+    "params": {
+      "angle": 0.0,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        "CONN_J1"
+      ],
+      "name": "Place connector J1",
+      "translate": [
+        -5.0,
+        0.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "CONN_P1",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 8.0,
+      "length": 10.0,
+      "name": "Connector P1 body",
+      "width": 9.0
+    }
+  },
+  {
+    "command": "solid.move",
+    "params": {
+      "angle": -90.0,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        "CONN_P1"
+      ],
+      "name": "Place connector P1",
+      "translate": [
+        120.0,
+        105.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "body_name": "CONN_P2",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "height": 8.0,
+      "length": 10.0,
+      "name": "Connector P2 body",
+      "width": 9.0
+    }
+  },
+  {
+    "command": "solid.move",
+    "params": {
+      "angle": 180.0,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bodies": [
+        "CONN_P2"
+      ],
+      "name": "Place connector P2",
+      "translate": [
+        265.0,
+        -0.0,
+        4.0
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "base": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "body_name": "CABLE_C1_seg1",
+      "height": 120.0,
+      "name": "Cable C1 straight 1",
+      "radius": 4.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "base": [
+        120.0,
+        0.0,
+        4.0
+      ],
+      "body_name": "CABLE_C2_seg1",
+      "height": 100.0,
+      "name": "Cable C2 straight 1",
+      "radius": 4.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "base": [
+        120.0,
+        0.0,
+        4.0
+      ],
+      "body_name": "CABLE_C3_seg1",
+      "height": 140.0,
+      "name": "Cable C3 straight 1",
+      "radius": 4.0
+    }
+  },
+  {
+    "command": "solid.sphere",
+    "params": {
+      "body_name": "SPLICE_S1",
+      "center": [
+        120.0,
+        0.0,
+        5.5
+      ],
+      "name": "Splice S1 marker",
+      "radius": 5.5
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "bodies": [
+        "CONN_J1",
+        "CONN_P1",
+        "CONN_P2"
+      ],
+      "color": "#1f2937"
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "bodies": [
+        "CABLE_C1_seg1",
+        "CABLE_C2_seg1",
+        "CABLE_C3_seg1"
+      ],
+      "color": "#2563eb"
+    }
+  },
+  {
+    "command": "appearance.assign",
+    "params": {
+      "bodies": [
+        "SPLICE_S1"
+      ],
+      "color": "#f59e0b"
+    }
+  }
+]

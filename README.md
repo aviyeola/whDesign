@@ -431,6 +431,8 @@ examples/demo/             demo project with generated `out/`
 examples/shielded-pair/    twisted-pair + braid shield + drain example
 examples/multicore/        multi-core jacketed cable part example
 examples/branch/           trunk + splice + two branch cables example
+examples/*/out/            checked-in reference outputs per example:
+                           cad/*.dxf, svg/*.svg and 3d/* (signature 3D model files)
 docs/user-guide.md         user/agent guide: CLI, MCP, YAML, calculations, outputs
 docs/implementation.md     implementation notes: architecture, algorithms, formats
 docs/diagnostics.md        diagnostic code reference

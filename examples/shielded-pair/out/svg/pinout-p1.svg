@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="210.0mm" viewBox="0 0 297.00 210.00">
+<title>Connector pinout — P1 — pinout-p1</title>
+<rect x="0" y="0" width="297.00" height="210.00" fill="#ffffff"/>
+<polygon points="15.000,131.800 141.000,131.800 141.000,71.800 15.000,71.800" stroke="#1f3f8f" stroke-width="0.450" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="15.000" y1="133.800" x2="141.000" y2="133.800" stroke="#1f3f8f" stroke-width="0.450" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78.000" y="137.800" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="middle" fill="#111111">cable side</text>
+<circle cx="33.000" cy="101.800" r="4.500" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="33.000" y="102.710" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="normal" text-anchor="middle" fill="#1f3f8f">1</text>
+<circle cx="51.000" cy="101.800" r="4.500" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="51.000" y="102.710" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="normal" text-anchor="middle" fill="#1f3f8f">2</text>
+<circle cx="69.000" cy="101.800" r="4.500" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69.000" y="102.710" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="normal" text-anchor="middle" fill="#1f3f8f">3</text>
+<circle cx="87.000" cy="101.800" r="4.500" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="87.000" y="102.710" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="normal" text-anchor="middle" fill="#1f3f8f">4</text>
+<circle cx="105.000" cy="101.800" r="4.500" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105.000" y="102.710" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="normal" text-anchor="middle" fill="#1f3f8f">5</text>
+<circle cx="123.000" cy="101.800" r="4.500" stroke="#1f3f8f" stroke-width="0.300" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="123.000" y="102.710" font-family="Arial, Helvetica, sans-serif" font-size="2.600" font-weight="normal" text-anchor="middle" fill="#1f3f8f">6</text>
+<text x="78.000" y="59.800" font-family="Arial, Helvetica, sans-serif" font-size="3.500" font-weight="bold" text-anchor="middle" fill="#111111">P1 — Molex Micro-Fit 3.0 plug, 6 circuits</text>
+<text x="78.000" y="65.800" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="middle" fill="#111111">Part: molex-43020-0600  |  plug  |  6 cavities  |  face view (not to scale)</text>
+<polygon points="155.000,109.800 279.000,109.800 279.000,67.800 155.000,67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="67.800" x2="279.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="73.800" x2="279.000" y2="73.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="79.800" x2="279.000" y2="79.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="85.800" x2="279.000" y2="85.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="91.800" x2="279.000" y2="91.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="97.800" x2="279.000" y2="97.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="103.800" x2="279.000" y2="103.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="109.800" x2="279.000" y2="109.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155.000" y1="109.800" x2="155.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="171.000" y1="109.800" x2="171.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="201.000" y1="109.800" x2="201.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="221.000" y1="109.800" x2="221.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="233.000" y1="109.800" x2="233.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="253.000" y1="109.800" x2="253.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="279.000" y1="109.800" x2="279.000" y2="67.800" stroke="#111111" stroke-width="0.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156.500" y="71.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="bold" text-anchor="start" fill="#111111">Cavity</text>
+<text x="172.500" y="71.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="bold" text-anchor="start" fill="#111111">Net</text>
+<text x="202.500" y="71.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="bold" text-anchor="start" fill="#111111">Wire</text>
+<text x="222.500" y="71.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="bold" text-anchor="start" fill="#111111">AWG</text>
+<text x="234.500" y="71.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="bold" text-anchor="start" fill="#111111">Color</text>
+<text x="254.500" y="71.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="bold" text-anchor="start" fill="#111111">To</text>
+<text x="156.500" y="77.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">1</text>
+<text x="172.500" y="77.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">VBAT</text>
+<text x="202.500" y="77.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">W1</text>
+<text x="222.500" y="77.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">20</text>
+<text x="234.500" y="77.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">red</text>
+<text x="254.500" y="77.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">J1.1</text>
+<text x="156.500" y="83.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">2</text>
+<text x="172.500" y="83.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">GND</text>
+<text x="202.500" y="83.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">W2</text>
+<text x="222.500" y="83.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">20</text>
+<text x="234.500" y="83.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">black</text>
+<text x="254.500" y="83.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">J1.2</text>
+<text x="156.500" y="89.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">3</text>
+<text x="172.500" y="89.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">CAN_H</text>
+<text x="202.500" y="89.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">W3</text>
+<text x="222.500" y="89.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">22</text>
+<text x="234.500" y="89.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">white</text>
+<text x="254.500" y="89.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">J1.3</text>
+<text x="156.500" y="95.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">4</text>
+<text x="172.500" y="95.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">CAN_L</text>
+<text x="202.500" y="95.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">W4</text>
+<text x="222.500" y="95.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">22</text>
+<text x="234.500" y="95.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">blue</text>
+<text x="254.500" y="95.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">J1.4</text>
+<text x="156.500" y="101.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">5</text>
+<text x="172.500" y="101.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">—</text>
+<text x="202.500" y="101.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">—</text>
+<text x="222.500" y="101.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">—</text>
+<text x="234.500" y="101.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">—</text>
+<text x="254.500" y="101.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">—</text>
+<text x="156.500" y="107.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">6</text>
+<text x="172.500" y="107.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">—</text>
+<text x="202.500" y="107.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">W5</text>
+<text x="222.500" y="107.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">24</text>
+<text x="234.500" y="107.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">green</text>
+<text x="254.500" y="107.640" font-family="Arial, Helvetica, sans-serif" font-size="2.400" font-weight="normal" text-anchor="start" fill="#111111">J1.6</text>
+<polygon points="5.000,205.000 292.000,205.000 292.000,5.000 5.000,5.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="102.000,200.000 287.000,200.000 287.000,155.000 102.000,155.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102.000" y1="171.500" x2="287.000" y2="171.500" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102.000" y1="180.000" x2="287.000" y2="180.000" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102.000" y1="188.500" x2="287.000" y2="188.500" stroke="#111111" stroke-width="0.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105.000" y="163.000" font-family="Arial, Helvetica, sans-serif" font-size="4.000" font-weight="bold" text-anchor="start" fill="#111111">Shielded CAN Sensor Harness</text>
+<text x="105.000" y="169.700" font-family="Arial, Helvetica, sans-serif" font-size="3.000" font-weight="normal" text-anchor="start" fill="#111111">Connector pinout — P1</text>
+<text x="105.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Scale 1:1</text>
+<text x="142.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Units: mm</text>
+<text x="187.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Rev: A</text>
+<text x="230.000" y="177.700" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Tol: see notes</text>
+<text x="105.000" y="186.000" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Sheet: pinout-p1</text>
+<text x="220.000" y="186.000" font-family="Arial, Helvetica, sans-serif" font-size="2.500" font-weight="normal" text-anchor="start" fill="#111111">Date: 2026-12-18</text>
+<text x="105.000" y="195.500" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#111111">Generated by harness — verify before manufacture</text>
+<text x="15.000" y="154.000" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">1. Dimensions in mm. Cut lengths are rounded up to 1 mm</text>
+<text x="15.000" y="157.300" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   after end allowances; tolerance ±5 mm unless noted.</text>
+<text x="15.000" y="160.600" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">2. Nailboard is 1:1 in model space; do not scale it — use</text>
+<text x="15.000" y="163.900" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   the wire list for cut lengths.</text>
+<text x="15.000" y="167.200" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">3. Twist CAN_H/CAN_L as pair CAN; keep drain W5 straight</text>
+<text x="15.000" y="170.500" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   and bond it to the shield at J1 only.</text>
+<text x="15.000" y="173.800" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">4. Confirm connector, terminal and shield ratings against</text>
+<text x="15.000" y="177.100" font-family="Arial, Helvetica, sans-serif" font-size="2.200" font-weight="normal" text-anchor="start" fill="#222222">   the part datasheets before production.</text>
+</svg>
