@@ -1,0 +1,19 @@
+[package]
+name = "harness-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "harness_mcp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "harness-mcp"
+path = "src/main.rs"
+
+[dependencies]
+harness-core = { path = "../harness-core" }
+harness-cli = { path = "../harness-cli" }
+serde.workspace = true
+serde_json.workspace = true

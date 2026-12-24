@@ -1,0 +1,25 @@
+[workspace]
+members = [
+    "crates/harness-core",
+    "crates/harness-draw",
+    "crates/harness-cadcraft",
+    "crates/harness-solidcraft",
+    "crates/harness-cli",
+    "crates/harness-mcp",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+indexmap = { version = "2", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+thiserror = "2"

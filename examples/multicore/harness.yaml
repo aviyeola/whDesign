@@ -1,0 +1,81 @@
+# Multi-core jacketed cable harness: 4 conductors inside one purchased,
+# shielded 4x22 AWG cable. Edit this file, then run
+# `harness check examples/multicore` and `harness build examples/multicore`.
+project: Multi-core Cable Harness
+revision: A
+units: mm
+description: 4-core shielded cable, 240 mm route, 290 mm cut length
+library: ../../library/library.yaml
+
+defaults:
+  end_allowance_mm: 25
+  tolerance_mm: 5
+  bend_radius_factor: 5
+  fill_factor: 0.6
+  round_up_mm: 1
+
+nets:
+  VBAT:
+    description: Battery positive feed
+    current_a: 1.0
+  GND:
+    description: Battery return
+    current_a: 1.0
+  CAN_H:
+    description: CAN bus high
+    voltage_v: 5
+  CAN_L:
+    description: CAN bus low
+    voltage_v: 5
+
+connectors:
+  J1:
+    part: molex-43025-0400
+    label: Controller receptacle
+    at: [0, 0]
+    angle_deg: 0
+  P1:
+    part: molex-43020-0400
+    label: Sensor plug
+    at: [160, 80]
+    angle_deg: -90
+
+cables:
+  C1:
+    from: J1
+    to: P1
+    # Purchased cable part: jacket OD, colours and shield come from the library.
+    part: multicore-4x22-shielded
+    label: TRUNK-4C
+    label_part: label-wrap-12x4
+    # L-shaped route: 160 mm along +X, then 80 mm along +Y.
+    route: [[0, 0], [160, 0], [160, 80]]
+
+wires:
+  # core: 1..4 selects a conductor; `wire:` and `color:` are derived from the
+  # cable part (red, black, white, blue for this part).
+  W1:
+    net: VBAT
+    from: J1.1
+    to: P1.1
+    core: 1
+    label_part: label-sleeve-core
+  W2:
+    net: GND
+    from: J1.2
+    to: P1.2
+    core: 2
+  W3:
+    net: CAN_H
+    from: J1.3
+    to: P1.3
+    core: 3
+  W4:
+    net: CAN_L
+    from: J1.4
+    to: P1.4
+    core: 4
+
+notes:
+  - Cable part dimensions, shield coverage and ratings are seed defaults; confirm against the datasheet.
+  - Label parts and sourcing data are placeholders; confirm before ordering.

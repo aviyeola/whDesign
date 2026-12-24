@@ -1,0 +1,7 @@
+# Rust build artifacts
+/target/
+
+# Generated outputs (rebuild with `harness build` / `harness model3d`)
+/out/
+examples/*/out/
+*.bak

@@ -1,0 +1,77 @@
+# Demo point-to-point harness: 4-wire CAN + power link between a Micro-Fit
+# receptacle and plug. Edit this file, then run `harness check examples/demo`
+# and `harness build examples/demo`.
+project: Demo CAN Harness
+revision: A
+units: mm
+description: 4-wire CAN and power link, 250 mm cut length
+
+defaults:
+  end_allowance_mm: 25
+  tolerance_mm: 5
+  bend_radius_factor: 5
+  fill_factor: 0.6
+  round_up_mm: 1
+
+nets:
+  VBAT:
+    description: Battery positive feed
+    current_a: 0.8
+  GND:
+    description: Battery return
+    current_a: 0.8
+  CAN_H:
+    description: CAN bus high
+    voltage_v: 5
+  CAN_L:
+    description: CAN bus low
+    voltage_v: 5
+
+connectors:
+  J1:
+    part: molex-43025-0400
+    label: Controller receptacle
+    at: [0, 0]
+    angle_deg: 0
+  P1:
+    part: molex-43020-0400
+    label: Sensor plug
+    at: [140, 60]
+    angle_deg: -90
+
+cables:
+  C1:
+    from: J1
+    to: P1
+    covering: braided-sleeve-8
+    # L-shaped route: 140 mm along +X, then 60 mm along +Y.
+    route: [[0, 0], [140, 0], [140, 60]]
+
+wires:
+  W1:
+    net: VBAT
+    from: J1.1
+    to: P1.1
+    wire: pvc-awg22
+    color: red
+  W2:
+    net: GND
+    from: J1.2
+    to: P1.2
+    wire: pvc-awg22
+    color: black
+  W3:
+    net: CAN_H
+    from: J1.3
+    to: P1.3
+    wire: pvc-awg22
+    color: white
+  W4:
+    net: CAN_L
+    from: J1.4
+    to: P1.4
+    wire: pvc-awg22
+    color: blue
+
+notes:
+  - Confirm connector and terminal ratings against the part datasheets before production.

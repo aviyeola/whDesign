@@ -1,0 +1,1054 @@
+# Starter part library for harness projects.
+#
+# All dimensions are millimetres. Electrical ratings are conservative defaults for
+# bundled harness wire, not a substitute for the connector or wire datasheet.
+# Extend or override by copying this file beside a project and naming it in
+# `library:` in harness.yaml.
+
+connectors:
+  # ---------------------------------------------------------------- Micro-Fit 3.0
+  molex-43025-0200:
+    name: Molex Micro-Fit 3.0 receptacle, 2 circuits
+    series: Molex Micro-Fit 3.0
+    gender: receptacle
+    cavities: 2
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43020-0200]
+  molex-43025-0400:
+    name: Molex Micro-Fit 3.0 receptacle, 4 circuits
+    series: Molex Micro-Fit 3.0
+    gender: receptacle
+    cavities: 4
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43020-0400]
+  molex-43025-0600:
+    name: Molex Micro-Fit 3.0 receptacle, 6 circuits
+    series: Molex Micro-Fit 3.0
+    gender: receptacle
+    cavities: 6
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43020-0600]
+  molex-43025-0800:
+    name: Molex Micro-Fit 3.0 receptacle, 8 circuits
+    series: Molex Micro-Fit 3.0
+    gender: receptacle
+    cavities: 8
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43020-0800]
+  molex-43025-1000:
+    name: Molex Micro-Fit 3.0 receptacle, 10 circuits
+    series: Molex Micro-Fit 3.0
+    gender: receptacle
+    cavities: 10
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43020-1000]
+  molex-43025-1200:
+    name: Molex Micro-Fit 3.0 receptacle, 12 circuits
+    series: Molex Micro-Fit 3.0
+    gender: receptacle
+    cavities: 12
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43020-1200]
+
+  molex-43020-0200:
+    name: Molex Micro-Fit 3.0 plug, 2 circuits
+    series: Molex Micro-Fit 3.0
+    gender: plug
+    cavities: 2
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43025-0200]
+  molex-43020-0400:
+    name: Molex Micro-Fit 3.0 plug, 4 circuits
+    series: Molex Micro-Fit 3.0
+    gender: plug
+    cavities: 4
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43025-0400]
+  molex-43020-0600:
+    name: Molex Micro-Fit 3.0 plug, 6 circuits
+    series: Molex Micro-Fit 3.0
+    gender: plug
+    cavities: 6
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43025-0600]
+  molex-43020-0800:
+    name: Molex Micro-Fit 3.0 plug, 8 circuits
+    series: Molex Micro-Fit 3.0
+    gender: plug
+    cavities: 8
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43025-0800]
+  molex-43020-1000:
+    name: Molex Micro-Fit 3.0 plug, 10 circuits
+    series: Molex Micro-Fit 3.0
+    gender: plug
+    cavities: 10
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43025-1000]
+  molex-43020-1200:
+    name: Molex Micro-Fit 3.0 plug, 12 circuits
+    series: Molex Micro-Fit 3.0
+    gender: plug
+    cavities: 12
+    terminal: molex-43030-0001
+    wire_range: {awg_min: 20, awg_max: 24}
+    current_rating_a: 8.5
+    cavity_pitch_mm: 3.0
+    mating: [molex-43025-1200]
+
+  # ---------------------------------------------------------------- Mini-Fit Jr
+  molex-5557-02R:
+    name: Molex Mini-Fit Jr receptacle, 2 circuits
+    series: Molex Mini-Fit Jr
+    gender: receptacle
+    cavities: 2
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5559-02P]
+  molex-5557-04R:
+    name: Molex Mini-Fit Jr receptacle, 4 circuits
+    series: Molex Mini-Fit Jr
+    gender: receptacle
+    cavities: 4
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5559-04P]
+  molex-5557-06R:
+    name: Molex Mini-Fit Jr receptacle, 6 circuits
+    series: Molex Mini-Fit Jr
+    gender: receptacle
+    cavities: 6
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5559-06P]
+  molex-5557-08R:
+    name: Molex Mini-Fit Jr receptacle, 8 circuits
+    series: Molex Mini-Fit Jr
+    gender: receptacle
+    cavities: 8
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5559-08P]
+  molex-5557-10R:
+    name: Molex Mini-Fit Jr receptacle, 10 circuits
+    series: Molex Mini-Fit Jr
+    gender: receptacle
+    cavities: 10
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5559-10P]
+  molex-5557-12R:
+    name: Molex Mini-Fit Jr receptacle, 12 circuits
+    series: Molex Mini-Fit Jr
+    gender: receptacle
+    cavities: 12
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5559-12P]
+
+  molex-5559-02P:
+    name: Molex Mini-Fit Jr plug, 2 circuits
+    series: Molex Mini-Fit Jr
+    gender: plug
+    cavities: 2
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5557-02R]
+  molex-5559-04P:
+    name: Molex Mini-Fit Jr plug, 4 circuits
+    series: Molex Mini-Fit Jr
+    gender: plug
+    cavities: 4
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5557-04R]
+  molex-5559-06P:
+    name: Molex Mini-Fit Jr plug, 6 circuits
+    series: Molex Mini-Fit Jr
+    gender: plug
+    cavities: 6
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5557-06R]
+  molex-5559-08P:
+    name: Molex Mini-Fit Jr plug, 8 circuits
+    series: Molex Mini-Fit Jr
+    gender: plug
+    cavities: 8
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5557-08R]
+  molex-5559-10P:
+    name: Molex Mini-Fit Jr plug, 10 circuits
+    series: Molex Mini-Fit Jr
+    gender: plug
+    cavities: 10
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5557-10R]
+  molex-5559-12P:
+    name: Molex Mini-Fit Jr plug, 12 circuits
+    series: Molex Mini-Fit Jr
+    gender: plug
+    cavities: 12
+    terminal: molex-5556T
+    wire_range: {awg_min: 18, awg_max: 24}
+    current_rating_a: 9.0
+    cavity_pitch_mm: 4.2
+    mating: [molex-5557-12R]
+
+  # ---------------------------------------------------------------- JST XH
+  jst-xhp-02:
+    name: JST XH receptacle, 2 circuits
+    series: JST XH
+    gender: receptacle
+    cavities: 2
+    terminal: jst-sxh-001t-p0.6
+    wire_range: {awg_min: 22, awg_max: 28}
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-b02b-xh-a]
+  jst-xhp-04:
+    name: JST XH receptacle, 4 circuits
+    series: JST XH
+    gender: receptacle
+    cavities: 4
+    terminal: jst-sxh-001t-p0.6
+    wire_range: {awg_min: 22, awg_max: 28}
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-b04b-xh-a]
+  jst-xhp-06:
+    name: JST XH receptacle, 6 circuits
+    series: JST XH
+    gender: receptacle
+    cavities: 6
+    terminal: jst-sxh-001t-p0.6
+    wire_range: {awg_min: 22, awg_max: 28}
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-b06b-xh-a]
+  jst-xhp-08:
+    name: JST XH receptacle, 8 circuits
+    series: JST XH
+    gender: receptacle
+    cavities: 8
+    terminal: jst-sxh-001t-p0.6
+    wire_range: {awg_min: 22, awg_max: 28}
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-b08b-xh-a]
+  jst-xhp-10:
+    name: JST XH receptacle, 10 circuits
+    series: JST XH
+    gender: receptacle
+    cavities: 10
+    terminal: jst-sxh-001t-p0.6
+    wire_range: {awg_min: 22, awg_max: 28}
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-b10b-xh-a]
+  jst-xhp-12:
+    name: JST XH receptacle, 12 circuits
+    series: JST XH
+    gender: receptacle
+    cavities: 12
+    terminal: jst-sxh-001t-p0.6
+    wire_range: {awg_min: 22, awg_max: 28}
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-b12b-xh-a]
+
+  jst-b02b-xh-a:
+    name: JST XH header, 2 circuits
+    series: JST XH
+    gender: header
+    cavities: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-xhp-02]
+  jst-b04b-xh-a:
+    name: JST XH header, 4 circuits
+    series: JST XH
+    gender: header
+    cavities: 4
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-xhp-04]
+  jst-b06b-xh-a:
+    name: JST XH header, 6 circuits
+    series: JST XH
+    gender: header
+    cavities: 6
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-xhp-06]
+  jst-b08b-xh-a:
+    name: JST XH header, 8 circuits
+    series: JST XH
+    gender: header
+    cavities: 8
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-xhp-08]
+  jst-b10b-xh-a:
+    name: JST XH header, 10 circuits
+    series: JST XH
+    gender: header
+    cavities: 10
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-xhp-10]
+  jst-b12b-xh-a:
+    name: JST XH header, 12 circuits
+    series: JST XH
+    gender: header
+    cavities: 12
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.5
+    mating: [jst-xhp-12]
+
+  # ---------------------------------------------------------------- JST PH
+  jst-phr-02:
+    name: JST PH receptacle, 2 circuits
+    series: JST PH
+    gender: receptacle
+    cavities: 2
+    terminal: jst-sph-002t-p0.5s
+    wire_range: {awg_min: 24, awg_max: 30}
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-b02b-ph-k-s]
+  jst-phr-04:
+    name: JST PH receptacle, 4 circuits
+    series: JST PH
+    gender: receptacle
+    cavities: 4
+    terminal: jst-sph-002t-p0.5s
+    wire_range: {awg_min: 24, awg_max: 30}
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-b04b-ph-k-s]
+  jst-phr-06:
+    name: JST PH receptacle, 6 circuits
+    series: JST PH
+    gender: receptacle
+    cavities: 6
+    terminal: jst-sph-002t-p0.5s
+    wire_range: {awg_min: 24, awg_max: 30}
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-b06b-ph-k-s]
+  jst-phr-08:
+    name: JST PH receptacle, 8 circuits
+    series: JST PH
+    gender: receptacle
+    cavities: 8
+    terminal: jst-sph-002t-p0.5s
+    wire_range: {awg_min: 24, awg_max: 30}
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-b08b-ph-k-s]
+  jst-phr-10:
+    name: JST PH receptacle, 10 circuits
+    series: JST PH
+    gender: receptacle
+    cavities: 10
+    terminal: jst-sph-002t-p0.5s
+    wire_range: {awg_min: 24, awg_max: 30}
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-b10b-ph-k-s]
+  jst-phr-12:
+    name: JST PH receptacle, 12 circuits
+    series: JST PH
+    gender: receptacle
+    cavities: 12
+    terminal: jst-sph-002t-p0.5s
+    wire_range: {awg_min: 24, awg_max: 30}
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-b12b-ph-k-s]
+
+  jst-b02b-ph-k-s:
+    name: JST PH header, 2 circuits
+    series: JST PH
+    gender: header
+    cavities: 2
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-phr-02]
+  jst-b04b-ph-k-s:
+    name: JST PH header, 4 circuits
+    series: JST PH
+    gender: header
+    cavities: 4
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-phr-04]
+  jst-b06b-ph-k-s:
+    name: JST PH header, 6 circuits
+    series: JST PH
+    gender: header
+    cavities: 6
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-phr-06]
+  jst-b08b-ph-k-s:
+    name: JST PH header, 8 circuits
+    series: JST PH
+    gender: header
+    cavities: 8
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-phr-08]
+  jst-b10b-ph-k-s:
+    name: JST PH header, 10 circuits
+    series: JST PH
+    gender: header
+    cavities: 10
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-phr-10]
+  jst-b12b-ph-k-s:
+    name: JST PH header, 12 circuits
+    series: JST PH
+    gender: header
+    cavities: 12
+    current_rating_a: 2.0
+    cavity_pitch_mm: 2.0
+    mating: [jst-phr-12]
+
+  # ---------------------------------------------------------------- TE Deutsch DT
+  dt06-2s:
+    name: TE Deutsch DT receptacle, 2 cavities
+    series: TE Deutsch DT
+    gender: receptacle
+    cavities: 2
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt04-2p]
+  dt06-4s:
+    name: TE Deutsch DT receptacle, 4 cavities
+    series: TE Deutsch DT
+    gender: receptacle
+    cavities: 4
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt04-4p]
+  dt06-6s:
+    name: TE Deutsch DT receptacle, 6 cavities
+    series: TE Deutsch DT
+    gender: receptacle
+    cavities: 6
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt04-6p]
+  dt06-8s:
+    name: TE Deutsch DT receptacle, 8 cavities
+    series: TE Deutsch DT
+    gender: receptacle
+    cavities: 8
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt04-8p]
+  dt06-12s:
+    name: TE Deutsch DT receptacle, 12 cavities
+    series: TE Deutsch DT
+    gender: receptacle
+    cavities: 12
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt04-12p]
+
+  dt04-2p:
+    name: TE Deutsch DT plug, 2 cavities
+    series: TE Deutsch DT
+    gender: plug
+    cavities: 2
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt06-2s]
+  dt04-4p:
+    name: TE Deutsch DT plug, 4 cavities
+    series: TE Deutsch DT
+    gender: plug
+    cavities: 4
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt06-4s]
+  dt04-6p:
+    name: TE Deutsch DT plug, 6 cavities
+    series: TE Deutsch DT
+    gender: plug
+    cavities: 6
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt06-6s]
+  dt04-8p:
+    name: TE Deutsch DT plug, 8 cavities
+    series: TE Deutsch DT
+    gender: plug
+    cavities: 8
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt06-8s]
+  dt04-12p:
+    name: TE Deutsch DT plug, 12 cavities
+    series: TE Deutsch DT
+    gender: plug
+    cavities: 12
+    terminal: te-dt-16-20
+    seal: te-dt-seal-16-20
+    wire_range: {awg_min: 16, awg_max: 20}
+    current_rating_a: 13.0
+    cavity_pitch_mm: 5.0
+    mating: [dt06-12s]
+
+  # ---------------------------------------------------------------- D-sub
+  dsub-de9-f:
+    name: D-sub DE-9 female
+    series: D-sub
+    gender: female
+    cavities: 9
+    rows: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.77
+    body: {width_mm: 31.0, depth_mm: 12.5}
+    mating: [dsub-de9-m]
+  dsub-de9-m:
+    name: D-sub DE-9 male
+    series: D-sub
+    gender: male
+    cavities: 9
+    rows: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.77
+    body: {width_mm: 31.0, depth_mm: 12.5}
+    mating: [dsub-de9-f]
+  dsub-da15-f:
+    name: D-sub DA-15 female
+    series: D-sub
+    gender: female
+    cavities: 15
+    rows: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.77
+    body: {width_mm: 39.0, depth_mm: 12.5}
+    mating: [dsub-da15-m]
+  dsub-da15-m:
+    name: D-sub DA-15 male
+    series: D-sub
+    gender: male
+    cavities: 15
+    rows: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.77
+    body: {width_mm: 39.0, depth_mm: 12.5}
+    mating: [dsub-da15-f]
+  dsub-db25-f:
+    name: D-sub DB-25 female
+    series: D-sub
+    gender: female
+    cavities: 25
+    rows: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.77
+    body: {width_mm: 53.0, depth_mm: 12.5}
+    mating: [dsub-db25-m]
+  dsub-db25-m:
+    name: D-sub DB-25 male
+    series: D-sub
+    gender: male
+    cavities: 25
+    rows: 2
+    current_rating_a: 3.0
+    cavity_pitch_mm: 2.77
+    body: {width_mm: 53.0, depth_mm: 12.5}
+    mating: [dsub-db25-f]
+
+wires:
+  pvc-awg26: &pvc26
+    name: PVC hook-up wire, 26 AWG
+    awg: 26
+    conductor_mm2: 0.14
+    od_mm: 1.3
+    insulation: PVC
+    temp_c: 105
+    current_a: 0.5
+    colors: &standard_colors [black, brown, red, orange, yellow, green, blue, violet, gray, white, pink, tan]
+  pvc-awg24:
+    name: PVC hook-up wire, 24 AWG
+    awg: 24
+    conductor_mm2: 0.20
+    od_mm: 1.4
+    insulation: PVC
+    temp_c: 105
+    current_a: 0.8
+    colors: *standard_colors
+  pvc-awg22:
+    name: PVC hook-up wire, 22 AWG
+    awg: 22
+    conductor_mm2: 0.33
+    od_mm: 1.6
+    insulation: PVC
+    temp_c: 105
+    current_a: 1.2
+    colors: *standard_colors
+  pvc-awg20:
+    name: PVC hook-up wire, 20 AWG
+    awg: 20
+    conductor_mm2: 0.52
+    od_mm: 1.8
+    insulation: PVC
+    temp_c: 105
+    current_a: 1.8
+    colors: *standard_colors
+  pvc-awg18:
+    name: PVC hook-up wire, 18 AWG
+    awg: 18
+    conductor_mm2: 0.82
+    od_mm: 2.1
+    insulation: PVC
+    temp_c: 105
+    current_a: 2.5
+    colors: *standard_colors
+  pvc-awg16:
+    name: PVC hook-up wire, 16 AWG
+    awg: 16
+    conductor_mm2: 1.31
+    od_mm: 2.4
+    insulation: PVC
+    temp_c: 105
+    current_a: 3.4
+    colors: *standard_colors
+  pvc-awg14:
+    name: PVC hook-up wire, 14 AWG
+    awg: 14
+    conductor_mm2: 2.08
+    od_mm: 2.8
+    insulation: PVC
+    temp_c: 105
+    current_a: 4.7
+    colors: *standard_colors
+  pvc-awg12:
+    name: PVC hook-up wire, 12 AWG
+    awg: 12
+    conductor_mm2: 3.31
+    od_mm: 3.2
+    insulation: PVC
+    temp_c: 105
+    current_a: 6.5
+    colors: *standard_colors
+  pvc-awg10:
+    name: PVC hook-up wire, 10 AWG
+    awg: 10
+    conductor_mm2: 5.26
+    od_mm: 4.0
+    insulation: PVC
+    temp_c: 105
+    current_a: 9.0
+    colors: *standard_colors
+
+  xlpe-awg26: &xlpe26
+    name: XLPE hook-up wire, 26 AWG
+    awg: 26
+    conductor_mm2: 0.14
+    od_mm: 1.2
+    insulation: XLPE
+    temp_c: 125
+    current_a: 0.7
+    colors: *standard_colors
+  xlpe-awg24:
+    name: XLPE hook-up wire, 24 AWG
+    awg: 24
+    conductor_mm2: 0.20
+    od_mm: 1.3
+    insulation: XLPE
+    temp_c: 125
+    current_a: 1.0
+    colors: *standard_colors
+  xlpe-awg22:
+    name: XLPE hook-up wire, 22 AWG
+    awg: 22
+    conductor_mm2: 0.33
+    od_mm: 1.5
+    insulation: XLPE
+    temp_c: 125
+    current_a: 1.5
+    colors: *standard_colors
+  xlpe-awg20:
+    name: XLPE hook-up wire, 20 AWG
+    awg: 20
+    conductor_mm2: 0.52
+    od_mm: 1.7
+    insulation: XLPE
+    temp_c: 125
+    current_a: 2.2
+    colors: *standard_colors
+  xlpe-awg18:
+    name: XLPE hook-up wire, 18 AWG
+    awg: 18
+    conductor_mm2: 0.82
+    od_mm: 1.9
+    insulation: XLPE
+    temp_c: 125
+    current_a: 3.0
+    colors: *standard_colors
+  xlpe-awg16:
+    name: XLPE hook-up wire, 16 AWG
+    awg: 16
+    conductor_mm2: 1.31
+    od_mm: 2.2
+    insulation: XLPE
+    temp_c: 125
+    current_a: 4.0
+    colors: *standard_colors
+  xlpe-awg14:
+    name: XLPE hook-up wire, 14 AWG
+    awg: 14
+    conductor_mm2: 2.08
+    od_mm: 2.6
+    insulation: XLPE
+    temp_c: 125
+    current_a: 5.5
+    colors: *standard_colors
+  xlpe-awg12:
+    name: XLPE hook-up wire, 12 AWG
+    awg: 12
+    conductor_mm2: 3.31
+    od_mm: 3.0
+    insulation: XLPE
+    temp_c: 125
+    current_a: 7.5
+    colors: *standard_colors
+  xlpe-awg10:
+    name: XLPE hook-up wire, 10 AWG
+    awg: 10
+    conductor_mm2: 5.26
+    od_mm: 3.7
+    insulation: XLPE
+    temp_c: 125
+    current_a: 10.0
+    colors: *standard_colors
+
+  silicone-awg22:
+    name: Silicone hook-up wire, 22 AWG
+    awg: 22
+    conductor_mm2: 0.33
+    od_mm: 1.9
+    insulation: Silicone
+    temp_c: 200
+    current_a: 1.5
+    colors: *standard_colors
+  silicone-awg20:
+    name: Silicone hook-up wire, 20 AWG
+    awg: 20
+    conductor_mm2: 0.52
+    od_mm: 2.1
+    insulation: Silicone
+    temp_c: 200
+    current_a: 2.2
+    colors: *standard_colors
+  silicone-awg18:
+    name: Silicone hook-up wire, 18 AWG
+    awg: 18
+    conductor_mm2: 0.82
+    od_mm: 2.4
+    insulation: Silicone
+    temp_c: 200
+    current_a: 3.0
+    colors: *standard_colors
+  silicone-awg16:
+    name: Silicone hook-up wire, 16 AWG
+    awg: 16
+    conductor_mm2: 1.31
+    od_mm: 2.7
+    insulation: Silicone
+    temp_c: 200
+    current_a: 4.0
+    colors: *standard_colors
+
+terminals:
+  molex-43030-0001:
+    name: Molex Micro-Fit crimp terminal, 20-24 AWG
+    wire_range: {awg_min: 20, awg_max: 24}
+  molex-43031-0001:
+    name: Molex Micro-Fit crimp terminal, 26-30 AWG
+    wire_range: {awg_min: 26, awg_max: 30}
+  molex-5556T:
+    name: Molex Mini-Fit Jr crimp terminal, 18-24 AWG
+    wire_range: {awg_min: 18, awg_max: 24}
+  jst-sxh-001t-p0.6:
+    name: JST XH crimp contact, 22-28 AWG
+    wire_range: {awg_min: 22, awg_max: 28}
+  jst-sph-002t-p0.5s:
+    name: JST PH crimp contact, 24-30 AWG
+    wire_range: {awg_min: 24, awg_max: 30}
+  te-dt-16-20:
+    name: TE Deutsch DT crimp terminal, 16-20 AWG
+    wire_range: {awg_min: 16, awg_max: 20}
+  te-dt-20-24:
+    name: TE Deutsch DT crimp terminal, 20-24 AWG
+    wire_range: {awg_min: 20, awg_max: 24}
+
+seals:
+  te-dt-seal-16-20:
+    name: TE Deutsch DT interface seal, 16-20 AWG
+    wire_range: {awg_min: 16, awg_max: 20}
+    od_range_mm: [2.0, 2.8]
+  te-dt-seal-20-24:
+    name: TE Deutsch DT interface seal, 20-24 AWG
+    wire_range: {awg_min: 20, awg_max: 24}
+    od_range_mm: [1.4, 2.2]
+  te-dt-cavity-plug:
+    name: TE Deutsch DT cavity plug
+
+coverings:
+  braided-sleeve-4:
+    name: Braided sleeving, 4 mm
+    kind: sleeve
+    od_mm: 4.0
+    id_mm: 3.0
+    min_bend_radius_mm: 12.0
+  braided-sleeve-6:
+    name: Braided sleeving, 6 mm
+    kind: sleeve
+    od_mm: 6.0
+    id_mm: 5.0
+    min_bend_radius_mm: 18.0
+  braided-sleeve-8:
+    name: Braided sleeving, 8 mm
+    kind: sleeve
+    od_mm: 8.0
+    id_mm: 6.8
+    min_bend_radius_mm: 24.0
+  braided-sleeve-10:
+    name: Braided sleeving, 10 mm
+    kind: sleeve
+    od_mm: 10.0
+    id_mm: 8.5
+    min_bend_radius_mm: 30.0
+  braided-sleeve-12:
+    name: Braided sleeving, 12 mm
+    kind: sleeve
+    od_mm: 12.0
+    id_mm: 10.0
+    min_bend_radius_mm: 36.0
+  braided-sleeve-16:
+    name: Braided sleeving, 16 mm
+    kind: sleeve
+    od_mm: 16.0
+    id_mm: 13.5
+    min_bend_radius_mm: 48.0
+  heat-shrink-6:
+    name: Heat-shrink tube, 6 mm, 3:1
+    kind: tube
+    od_mm: 6.0
+    id_mm: 5.0
+    min_bend_radius_mm: 12.0
+  heat-shrink-9:
+    name: Heat-shrink tube, 9 mm, 3:1
+    kind: tube
+    od_mm: 9.0
+    id_mm: 7.5
+    min_bend_radius_mm: 18.0
+  heat-shrink-12:
+    name: Heat-shrink tube, 12 mm, 3:1
+    kind: tube
+    od_mm: 12.0
+    id_mm: 10.0
+    min_bend_radius_mm: 24.0
+  spiral-wrap-10:
+    name: Spiral wrap, 10 mm
+    kind: tape
+    od_mm: 10.0
+    id_mm: 8.0
+    min_bend_radius_mm: 30.0
+  spiral-wrap-16:
+    name: Spiral wrap, 16 mm
+    kind: tape
+    od_mm: 16.0
+    id_mm: 13.0
+    min_bend_radius_mm: 48.0
+  pvc-tube-10:
+    name: PVC tube, 10 mm
+    kind: conduit
+    od_mm: 10.0
+    id_mm: 8.0
+    min_bend_radius_mm: 40.0
+  pvc-tube-16:
+    name: PVC tube, 16 mm
+    kind: conduit
+    od_mm: 16.0
+    id_mm: 13.5
+    min_bend_radius_mm: 64.0
+
+shields:
+  shield-braid-85:
+    name: Braided shield, 85% coverage
+    kind: braid
+    coverage_percent: 85
+  shield-braid-95:
+    name: Braided shield, 95% coverage
+    kind: braid
+    coverage_percent: 95
+  shield-foil-100:
+    name: Foil shield, 100% coverage
+    kind: foil
+    coverage_percent: 100
+  shield-foil-braid-100:
+    name: Foil + braid shield
+    kind: foil_braid
+    coverage_percent: 100
+
+cables:
+  # Seed multi-core cable parts are generic examples: confirm construction,
+  # conductor colours, ratings, OD, bend radius and price against the datasheet.
+  multicore-4x22-shielded:
+    name: Shielded 4-core 22 AWG cable, 6.5 mm jacket
+    conductors: 4
+    awg: 22
+    conductor_od_mm: 1.6
+    jacket_od_mm: 6.5
+    colors: [red, black, white, blue]
+    shield: braid
+    min_bend_radius_mm: 32
+    current_a: 1.2
+    notes: Seed cable part; confirm shield coverage and bend rating.
+    sourcing:
+      mpn: CABLE-4X22-SH
+      distributor: Placeholder
+      url: https://example.com/cables/multicore-4x22-shielded
+      unit_cost: 2.4
+  multicore-3x18-unshielded:
+    name: Unshielded 3-core 18 AWG cable, 7.0 mm jacket
+    conductors: 3
+    awg: 18
+    conductor_od_mm: 2.1
+    jacket_od_mm: 7.0
+    colors: [brown, blue, green]
+    min_bend_radius_mm: 28
+    current_a: 2.5
+    notes: Seed cable part.
+    sourcing:
+      mpn: CABLE-3X18
+      distributor: Placeholder
+      unit_cost: 1.6
+
+labels:
+  # Seed label parts and sourcing values are placeholders: confirm size,
+  # material, printer compatibility and price before ordering.
+  label-wrap-12x4:
+    name: Wrap-around cable label, 12 x 4 mm
+    kind: wrap
+    size: 12 x 4 mm
+    material: Vinyl, white
+    notes: Seed label part; confirm printer and adhesive compatibility.
+    sourcing:
+      mpn: LABEL-12X4-WH
+      distributor: Placeholder
+      url: https://example.com/labels/label-12x4
+      unit_cost: 0.05
+  label-flag-9x5:
+    name: Flag label, 9 x 5 mm
+    kind: flag
+    size: 9 x 5 mm
+    material: Polyester, white
+    notes: Seed label part.
+    sourcing:
+      mpn: LABEL-FLAG-9X5-WH
+      distributor: Placeholder
+      unit_cost: 0.08
+  label-sleeve-core:
+    name: Heat-shrink wire marker sleeve, 1.5-3.0 mm
+    kind: sleeve
+    size: 1.5-3.0 mm
+    material: Cross-linked polyolefin, white
+    notes: Seed label part for single wires.
+    sourcing:
+      mpn: MARKER-1.5-3.0-WH
+      distributor: Placeholder
+      unit_cost: 0.04
